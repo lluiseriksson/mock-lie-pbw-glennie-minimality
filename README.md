@@ -1,6 +1,6 @@
 # mock-lie-pbw-glennie-minimality
 
-Complete unconditional resolution of Zusmanovich's PBW conjecture (Conjecture 2.1, *Linear Algebra Appl.* 518 (2017), 79-96, `arXiv:1608.05861v3`) for mock-Lie (Jacobi-Jordan) algebras in all dimensions and all ordered bases, complete characteristic-3 classification, sharp unconditional minimality of dimension 44 for Glennie's identity $G_8$ (Question 4.1), and exact degree-6 universal speciality over every field of characteristic $\neq 2, 3$ (Question 4.2).
+Complete unconditional resolution of Zusmanovich's PBW conjecture (Conjecture 2.1, *Linear Algebra Appl.* 518 (2017), 79-96, `arXiv:1608.05861v3`) for mock-Lie (Jacobi-Jordan) algebras in all dimensions and all ordered bases, complete characteristic-3 classification, minimality of dimension 44 for all mock-Lie algebras violating Glennie's identity $G_8$ (Question 4.1, with no nilpotency-index hypothesis), and exact degree-6 universal speciality over every field of characteristic $\neq 2, 3$ (Question 4.2).
 
 Author: Lluis Eriksson (MIT License).
 

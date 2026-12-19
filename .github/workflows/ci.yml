@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Verify SHA256SUMS
+        run: sha256sum -c SHA256SUMS
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -35,5 +37,3 @@ jobs:
           lake env lean -DwarningAsError=true MockLiePBW.lean
           lake env leanchecker --fresh MockLiePBW
           lake env lean -DwarningAsError=true AuditAxioms.lean
-      - name: Verify SHA256SUMS
-        run: sha256sum -c SHA256SUMS

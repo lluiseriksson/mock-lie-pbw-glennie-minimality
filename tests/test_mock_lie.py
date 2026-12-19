@@ -33,7 +33,7 @@ def test_glennie_and_gl3_action(summary):
     assert summary["glennie_assoc_zero"] is True
     gl3 = summary["gl3_action_A8"]
     assert gl3["w_values"] == {"w1": -96, "w2": 96, "w3": -96}
-    assert gl3["s3_alternating_verified"] is True
+    assert gl3["s3_signed_perm_covariance_verified"] is True
     assert len(gl3["transvections_verified"]) == 6
     assert set(gl3["transvections_verified"]) == {
         "E_12(t)", "E_13(t)", "E_21(t)", "E_23(t)", "E_31(t)", "E_32(t)"

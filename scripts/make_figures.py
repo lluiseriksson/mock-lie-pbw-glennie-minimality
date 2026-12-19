@@ -59,7 +59,7 @@ def main():
         ax2.text(md + 2.5, y - h / 2, str(md), va="center", fontsize=7.5, color="#1b5e20")
     ax2.set_yticks(y_pos)
     ax2.set_yticklabels(labels, fontsize=8.5)
-    ax2.set_xlabel("Dimension (exact $\\mathbb{Z}$-certified, bad primes $\\subseteq \\{2,3\\}$)", fontsize=9.5)
+    ax2.set_xlabel("Dimension ($\\dim U_\\lambda$ over $\\mathbb{Q}$; injectivity uniform for $\\mathrm{char}\\,K\\neq 2,3$)", fontsize=8.8)
     ax2.set_title("(b) Degree-6 multidegrees: $\\mathrm{MLie}_\\lambda \\hookrightarrow U(\\mathrm{MLie})_\\lambda$", fontsize=10.5, pad=8)
     ax2.set_xlim(0, 205)
     ax2.grid(axis="x", linestyle="--", alpha=0.35)

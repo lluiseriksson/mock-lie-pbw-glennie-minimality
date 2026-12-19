@@ -16,9 +16,9 @@ Verifies:
      w1 = G_8(b,c,a) = -96 e_(2,3,3), w2 = -G_8(a,c,b) = +96 e_(3,2,3),
      w3 = G_8(a,b,c) = -96 e_(3,3,2).
   3. Exact GL_3(K)-module isomorphism A_8 ~= (det V)^3 tensor V^* over every
-     field K with char K != 2, 3: verified via S_3 alternating signs and
-     exact polynomial coefficients in Z[t] for all 6 elementary transvections
-     E_ij(t) (i != j).
+     field K with char K != 2, 3: verified via signed permutation covariance
+     of the ordered triple (w1, w2, w3) under S_3 and exact polynomial
+     identities in Z[1/2][t] for all 6 elementary transvections E_ij(t).
   4. Unique maximal graded ideal I_max(phi_3) in A: exact dim = 8 (the exact
      span of all 8 multidegrees with deg_c = 3), quotient M = A / I_max(phi_3)
      has dim = 44, Hilbert vector = [3, 6, 8, 9, 8, 6, 3, 1], all pivot primes
@@ -405,7 +405,10 @@ def verify_poly_transvections(bsize, prod):
     assert w2 == {(3, 2, 3): {0: {0: Fraction(96)}}}, w2
     assert w3 == {(3, 3, 2): {0: {0: Fraction(-96)}}}, w3
 
-    # Verify full S_3 alternating property of G_8(x, y, z)
+    # Verify exact S_3 signed permutation covariance of the ordered triple (w1, w2, w3)!
+    # Note: G_8(x, y, z) is skew-symmetric in (x, y) only, NOT completely alternating;
+    # the ordered triple w_i = (-1)^{i-1} G_8(g_1, ..., hat{g_i}, ..., g_3, g_i) transforms
+    # by the signed permutation representation (det pi)^3 (pi^{-1})^T = cof(pi).
     assert G8_e(b, a, c) == scale_e(w3, Fraction(-1))
     assert G8_e(c, b, a) == scale_e(w1, Fraction(-1))
     assert G8_e(c, a, b) == w2
@@ -460,7 +463,7 @@ def verify_poly_transvections(bsize, prod):
             transvection_checks.append(f"E_{i+1}{j+1}(t)")
     return {
         "w_values": {"w1": -96, "w2": 96, "w3": -96},
-        "s3_alternating_verified": True,
+        "s3_signed_perm_covariance_verified": True,
         "transvections_verified": transvection_checks,
     }
 
@@ -1012,10 +1015,8 @@ def main():
     um_res = verify_glennie_in_U_M()
     pbw_res = verify_small_pbw_examples()
 
-    elapsed_ms = int((time.time() - t0) * 1000)
     summary = {
         "status": "ALL_CHECKS_PASSED",
-        "elapsed_ms": elapsed_ms,
         "free_3_deg8": {
             "dim_A": 52,
             "hilbert_A": hilbert_A,
@@ -1037,7 +1038,7 @@ def main():
     out_path = os.path.join(out_dir, "verification_summary.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(summary, f, indent=2)
-    print(f"ALL CHECKS PASSED in {elapsed_ms} ms -> {out_path}", flush=True)
+    print(f"ALL CHECKS PASSED -> {out_path}", flush=True)
 
 
 if __name__ == "__main__":

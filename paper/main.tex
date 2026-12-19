@@ -32,11 +32,12 @@
 \newcommand{\SL}{\mathrm{SL}}
 \newcommand{\gr}{\mathrm{gr}}
 \newcommand{\ch}{\operatorname{char}}
-\newcommand{\id}{\mathrm{id}}
+\newcommand{\End}{\operatorname{End}}
 \newcommand{\M}{\mathfrak{M}}
 \newcommand{\Imax}{I_{\max}}
+\newcommand{\pr}{\operatorname{pr}}
 
-\title[PBW, Minimality of dim 44, and Degree-6 Speciality for Mock-Lie Algebras]{Resolution of Zusmanovich's PBW Conjecture for Mock-Lie Algebras,\\ Sharp Minimality of the 44-Dimensional Glennie Algebra,\\ and Degree-6 Universal Speciality}
+\title[PBW, Minimality of dim 44, and Degree-6 Speciality for Mock-Lie Algebras]{Resolution of Zusmanovich's PBW Conjecture for Mock-Lie Algebras,\\ Minimality of the 44-Dimensional Glennie Algebra,\\ and Degree-6 Universal Speciality}
 
 \author{Lluis Eriksson}
 \address{Independent Researcher}
@@ -51,52 +52,55 @@ We investigate three open statements from Pasha Zusmanovich's paper
 (\emph{Linear Algebra Appl.}~518 (2017), 79--96; \texttt{arXiv:1608.05861v3})
 concerning commutative algebras satisfying the Jacobi identity (mock-Lie, or
 Jacobi--Jordan, algebras) and their universal Jordan enveloping algebras
-$U(L) = T(L)/\langle u\otimes v + v\otimes u - 2(u\circ v),\, u\otimes u - u\circ u \rangle$.
+$U(L) = T(L)/\langle u\otimes v + v\otimes u - 2(u\circ v),\, u\otimes u - u\circ u \rangle$
+(for $\ch K \neq 2$).
 
-First, we give a complete, unconditional, purely analytical proof of
-Zusmanovich's Poincar\'e--Birkhoff--Witt (PBW) conjecture in all dimensions
-(finite and infinite) and for every totally ordered basis over every field $K$
-with $\ch K \neq 2, 3$: a mock-Lie algebra $L$ satisfies the PBW theorem if and
+First, we give a complete, purely analytical proof of Zusmanovich's
+Poincar\'e--Birkhoff--Witt (PBW) conjecture in all dimensions (finite and
+infinite) and for every totally ordered basis over every field $K$ with
+$\ch K \neq 2, 3$: a mock-Lie algebra $L$ satisfies the PBW theorem if and
 only if $L$ is abelian. The obstruction is universal and occurs in degree $2$:
 every non-abelian $L$ contains linearly independent $a$ and $b = a^{\circ 2}$
-satisfying $\iota(a)\iota(b) = 0$ in $U(L)$, which yields a nonzero $2\times 2$
-minor coefficient in every ordered basis expansion. We also obtain the complete
-characteristic-$3$ classification in all dimensions (under both the standard and
-unhalved enveloping conventions): PBW holds if and only if $L$ is abelian or
-isomorphic to the one-dimensional idempotent algebra $Ke$ with $e^{\circ 2}=e$.
+satisfying $\iota(a)\iota(b) = 0$ in $U(L)$, which produces a nonzero
+$2\times 2$ minor coefficient in every ordered basis expansion. We also give
+the complete characteristic-$3$ classification in all dimensions (under both
+the standard and unhalved enveloping conventions): PBW holds if and only if
+$L$ is abelian or isomorphic to the one-dimensional idempotent algebra $Ke$
+with $e^{\circ 2} = e$.
 
 Second, addressing the minimal-dimension question for exceptional mock-Lie
-algebras, we prove unconditionally (with no grading hypothesis, no
-$3$-generator hypothesis, and no algebraic closure assumption) that over every
-field $K$ with $\ch K \neq 2, 3$, every mock-Lie algebra $L$ of nilpotency
-index at most $9$ (meaning $L^9 = 0$ for the full parenthesized power
-filtration) on which Glennie's degree-$8$ identity $G_8$ does not vanish
-identically satisfies $\dim_K L \ge 44$; when equality holds, for any triple
-$x,y,z\in L$ with $G_8(x,y,z)\neq 0$ we have $L = \langle x,y,z\rangle$ and
-$\gr(L) \cong \M$, the $44$-dimensional Hentzel--Jacobs--Sverchkov algebra (with
-$L \cong \M$ when $L$ is $\Z$-graded with $x,y,z$ homogeneous of degree $1$).
-The proof combines a purely analytical descending-filtration and $\SL_3(K)$
-transitivity reduction with exact zero-float $\Z[\tfrac{1}{2}]$/$\Q$ and
-$\Z[t]$ computations on $A = F_3/F_3^9$ ($\dim_K A = 52$).
+algebras, we prove (with no nilpotency-index hypothesis, no grading hypothesis,
+no $3$-generator hypothesis, and no algebraic closure assumption) that over
+every field $K$ with $\ch K \neq 2, 3$, every mock-Lie algebra $L$ on which
+Glennie's degree-$8$ identity $G_8$ does not vanish identically satisfies
+$\dim_K L \ge 44$; when $\dim_K L = 44$, we necessarily have $L^9 = 0$,
+$L = \langle x,y,z\rangle$ for any witnessing triple $x,y,z\in L$, and
+$\gr(L) \cong \M$, the $44$-dimensional Hentzel--Jacobs--Sverchkov algebra
+(with $L \cong \M$ when $L$ is $\Z$-graded with $x,y,z$ homogeneous of degree
+$1$). The proof combines an Engel-type finite-dimensional nilpotence lemma, a
+descending-filtration reduction, and an $\SL_3(K)$-transitivity argument with
+exact $\Z[\tfrac{1}{2}]$/$\Q$ and $\Z[\tfrac{1}{2}][t]$ computations on
+$A = F_3/F_3^9$ ($\dim_K A = 52$).
 
-Third, addressing the minimal-nilpotency-index question, we establish via exact
-integer dual certificates (with all Jacobi pivot primes and pairing determinant
-primes contained in $\{2,3\}$) that no mock-Lie $s$-identity of total degree
-at most $6$ exists over any field $K$ with $\ch K \neq 2, 3$: the canonical
-map $\MLie_\lambda \to U(\MLie)_\lambda$ is injective for all $29$ partitions
-$\lambda \vdash d$ with $1 \le d \le 6$ (including all $11$ partitions of $6$,
-up to $(1^6)$ with $|T_{(1^6)}| = 720$, $\operatorname{rank} J_{(1^6)} = 545$,
-and $\dim \MLie_{(1^6)} = 50$). Consequently, every free nilpotent mock-Lie
-algebra of nilpotency index at most $7$ is special over every field with
-$\ch K \neq 2, 3$.
+Third, addressing the minimal-nilpotency-index question, we establish via
+exact integer dual certificates (with all Jacobi pivot primes and pairing
+determinant primes contained in $\{2,3\}$) that no nonzero mock-Lie
+$s$-identity of total degree at most $6$ exists over any field $K$ with
+$\ch K \neq 2, 3$: the canonical map $\MLie_\lambda \to U(\MLie)_\lambda$ is
+injective over every such field for all $29$ partitions $\lambda \vdash d$
+with $1 \le d \le 6$ (including all $11$ partitions of $6$, up to $(1^6)$ with
+$|T_{(1^6)}| = 720$, $\dim \MLie_{(1^6)} = 50$, and characteristic-$0$ rank
+$\operatorname{rank}_\Q J_{(1^6)} = 545$). Consequently, every free nilpotent
+mock-Lie algebra of nilpotency index at most $7$ is special over every field
+with $\ch K \neq 2, 3$.
 
-We explicitly separate analytical proofs, exact finite zero-float
-computations (\texttt{verify\_zero\_float.py}, \texttt{hp\_check.py}, and
-\texttt{pytest}), and machine-checked Lean~4.36.0 pure-\texttt{Init} proofs
-($58$ audited declarations in \texttt{lean/MockLiePBW.lean}, all within
+We separate analytical proofs, exact finite computations
+(\texttt{verify\_zero\_float.py} and \texttt{pytest}), and machine-checked
+Lean~4.36.0 pure-\texttt{Init} proofs ($58$ audited declarations in
+\texttt{lean/MockLiePBW.lean}, all within
 $\{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$,
-covering the abstract PBW resolution, the characteristic-$3$ lemmas, and the
-structural bridge theorems; Lean does not re-check the finite matrix tables).
+covering the abstract PBW obstruction, core characteristic-$3$ lemmas, and
+structural bridge theorems; Lean does not re-verify the finite matrix tables).
 \end{abstract}
 
 \maketitle
@@ -111,60 +115,68 @@ x \circ y = y \circ x, \qquad
 (x \circ y) \circ z + (y \circ z) \circ x + (z \circ x) \circ y = 0
 \qquad (\forall x,y,z \in L).
 \end{equation}
-When $\ch K \neq 2, 3$, setting $x = y = z$ gives $3(x \circ x) \circ x = 0$,
-hence $(x \circ x) \circ x = 0$; conversely, linearizing this nil-index-$3$
-condition recovers the Jacobi identity. Thus mock-Lie algebras over fields of
-characteristic different from $2$ and $3$ coincide with commutative nilalgebras
-of nil index at most $3$, and in particular are Jordan algebras.
+Writing $L_x(y) := x \circ y$ for left multiplication, the Jacobi identity
+reads $L_{x\circ y} = -(L_x L_y + L_y L_x)$. In particular, when
+$\ch K \neq 2$, we have $L_{x\circ x} = -2 L_x^2$, which commutes with $L_x$;
+thus every mock-Lie algebra over a field of characteristic different from $2$
+is a Jordan algebra. When $\ch K \neq 2, 3$, setting $x = y = z$
+in~\eqref{eq:mock-lie} gives $3(x \circ x) \circ x = 0$, hence
+$(x \circ x) \circ x = 0$; conversely, complete polarization of
+$(x \circ x) \circ x = 0$ yields twice the Jacobi identity over any field of
+characteristic different from $2$ and $3$.
 
-For any commutative algebra $L$, the \emph{universal Jordan enveloping algebra}
-$U(L)$ is the quotient of the unital tensor algebra $T(L)$ by the two-sided
-ideal generated by
+For any commutative algebra $L$ over a field $K$ with $\ch K \neq 2$, the
+\emph{universal Jordan enveloping algebra} $U(L)$ is the quotient of the
+unital tensor algebra $T(L)$ by the two-sided ideal generated by
 \begin{equation}\label{eq:env-rel}
 u \otimes v + v \otimes u - 2(u \circ v), \qquad u \otimes u - u \circ u
 \qquad (u, v \in L),
 \end{equation}
-together with the canonical linear map $\iota : L \to U(L)$. In the notation of
-Zusmanovich~\cite{Zusmanovich2017}, $U(L)$ is universal among associative
-unital $K$-algebras $A$ equipped with a homomorphism of commutative algebras
-$\varphi : L \to A^{(+)}$, where $A^{(+)}$ carries the symmetrized product
-$x \bullet y = \tfrac{1}{2}(xy + yx)$. A mock-Lie algebra $L$ is called
-\emph{special} if it embeds into $A^{(+)}$ for some associative algebra $A$
-(equivalently, if $\iota : L \to U(L)$ is injective), and \emph{exceptional}
-otherwise. Note that the first family of relations in~\eqref{eq:env-rel}
-implies the second whenever $\ch K \neq 2$.
+together with the canonical linear map $\iota : L \to U(L)$. (When
+$\ch K \neq 2$, setting $u = v$ in the first family yields twice the second,
+so the two families are redundant.) By~\cite{Jacobson1968,Zusmanovich2017},
+$U(L)$ is universal among unital associative $K$-algebras $B$ equipped with a
+homomorphism of commutative algebras $\varphi : L \to B^{(+)}$, where
+$B^{(+)}$ carries the symmetrized product $x \bullet y = \tfrac{1}{2}(xy + yx)$.
+A mock-Lie algebra $L$ is called \emph{special} if it embeds into $B^{(+)}$
+for some associative algebra $B$ (equivalently, after unitizing $B$ if
+needed, if $\iota : L \to U(L)$ is injective), and \emph{exceptional}
+otherwise.
 
-In~\cite{Zusmanovich2017}, Zusmanovich established the failure of Ado's theorem
-for mock-Lie algebras via a computer-verified reconstruction of the
-$44$-dimensional Hentzel--Jacobs--Sverchkov algebra $\M$~\cite{HJS1997}, and
-formulated one conjecture and two open questions:
+In~\cite{Zusmanovich2017}, Zusmanovich verified the failure of Ado's theorem
+for mock-Lie algebras by reconstructing the $44$-dimensional
+Hentzel--Jacobs--Sverchkov algebra $\M$~\cite{HJS1997}, and formulated one
+conjecture and two open questions:
 \begin{itemize}
 \item \textbf{Conjecture~2.1 of~\cite{Zusmanovich2017} (PBW):} \emph{The
 mock-Lie algebras for which the Poincar\'e--Birkhoff--Witt theorem holds are
-exactly the abelian algebras.} (Theorem~2.2 of~\cite{Zusmanovich2017}, due to
-I.~Shestakov, proved this for finite-dimensional algebras by showing
+exactly the abelian algebras.} (Theorem~2.2 of~\cite{Zusmanovich2017},
+attributed to I.~Shestakov, established the finite-dimensional case via
 $\dim U(L) \le 3\cdot 2^{n-2} < 2^n$, leaving the infinite-dimensional case
 and the characteristic-$3$ boundary open.)
 \item \textbf{Question~4.1 of~\cite{Zusmanovich2017} (Minimal dimension):}
 \emph{What is the minimal possible dimension of an exceptional mock-Lie
 algebra?} Known bounds in~\cite{Zusmanovich2017} are $7 \le \dim L \le 44$,
-with $44$ achieved by $\M$ on which Glennie's identity $G_8$ does not vanish.
+with $44$ achieved by $\M$ on which Glennie's identity $G_8$~\cite{Glennie1966}
+does not vanish.
 \item \textbf{Question~4.2 of~\cite{Zusmanovich2017} (Minimal nilpotency
 index):} \emph{What is the minimal nilpotency index of an exceptional mock-Lie
-algebra?} Known bounds in~\cite{Zusmanovich2017} are $6 \le c \le 9$, with $9$
-achieved by $\M$ ($\M^9 = 0$).
+algebra?} Citing Slin'ko's theorem for Jordan algebras,~\cite{Zusmanovich2017}
+records the bounds $6 \le c \le 9$, with $9$ achieved by $\M$ ($\M^9 = 0$).
 \end{itemize}
 
-\subsection{Main results and exact verification scopes}\label{sec:main-results}
+\subsection{Main results}\label{sec:main-results}
 
 We adopt the standard non-associative power filtration defined inductively by
 $L^1 := L$ and $L^k := \sum_{i=1}^{k-1} L^i \circ L^{k-i}$ for $k \ge 2$ (so
 $L^k = 0$ means every parenthesized product of at least $k$ elements of $L$
-vanishes, and a nilpotent algebra has \emph{nilpotency index} equal to the
-least $c \ge 1$ with $L^c = 0$). All vector spaces and algebras are over an
-arbitrary field $K$ unless stated otherwise.
+vanishes, and the \emph{nilpotency index} of a nilpotent algebra is the least
+$c \ge 1$ with $L^c = 0$). The \emph{center} of a commutative algebra $L$
+means its annihilator $Z(L) := \{z \in L : z \circ L = 0\}$ (not the
+associative center). All vector spaces and algebras are over an arbitrary
+field $K$ unless stated otherwise.
 
-\begin{theorem}[Complete resolution of the PBW conjecture; purely analytical and Lean-formalized]\label{thm:pbw}
+\begin{theorem}[Complete resolution of the PBW conjecture]\label{thm:pbw}
 Let $K$ be any field with $\ch K \neq 2, 3$, and let $L$ be any mock-Lie
 algebra over $K$ (finite- or infinite-dimensional). The following conditions
 are equivalent:
@@ -187,7 +199,7 @@ $2$, and $a \wedge b \neq 0$ lies in the kernel of
 $\bigwedge^2(L) \twoheadrightarrow \gr_2 U(L)$.
 \end{theorem}
 
-\begin{theorem}[Complete characteristic-$3$ classification; purely analytical, core lemmas Lean-formalized]\label{thm:char3}
+\begin{theorem}[Complete characteristic-$3$ classification]\label{thm:char3}
 Let $K$ be any field with $\ch K = 3$, and let $L$ be any mock-Lie algebra over
 $K$ (finite- or infinite-dimensional). Under either the standard enveloping
 presentation~\eqref{eq:env-rel} or the unhalved presentation
@@ -199,8 +211,9 @@ In the latter case, $U(Ke) \cong K[e]/(e^2 - e)$ (respectively,
 $K[e]/(e^2 + e)$) has $K$-basis $\{1, \iota(e)\}$.
 \end{theorem}
 
-To state our minimality theorem for Glennie's identity $G_8$, recall the Jordan
-triple product $\{X, Y, Z\} := X\circ(Y\circ Z) - Y\circ(Z\circ X) + Z\circ(X\circ Y)$
+To state our minimality theorem for Glennie's identity $G_8$~\cite{Glennie1966},
+recall the Jordan triple product
+$\{X, Y, Z\} := X\circ(Y\circ Z) - Y\circ(Z\circ X) + Z\circ(X\circ Y)$
 and the polynomial
 \begin{equation}\label{eq:glennie-H}
 H(X, Y, Z) := 2\bigl\{\{Z, \{X, Y, X\}, Z\},\, Y,\, Z \circ X\bigr\}
@@ -212,21 +225,24 @@ triple product to $\{X, Y, Z\} = -2\, Y \circ (Z \circ X)$. We set
 \begin{equation}\label{eq:glennie-G8}
 G_8(a, b, c) := H(a, c, b) - H(b, c, a),
 \end{equation}
-which is multihomogeneous of multidegree $(3, 3, 2)$ in $(a, b, c)$.
+which is multihomogeneous of multidegree $(3, 3, 2)$ in $(a, b, c)$ and
+skew-symmetric in its first two arguments ($G_8(b,a,c) = -G_8(a,b,c)$).
 
-\begin{theorem}[Sharp unconditional minimality of $\dim 44$ for $G_8$; analytical reduction + exact zero-float computation]\label{thm:min44}
+\begin{theorem}[Minimality of $\dim 44$ for all $G_8$-violating mock-Lie algebras]\label{thm:min44}
 Let $K$ be any field with $\ch K \neq 2, 3$, and let $F_3$ be the free
-$3$-generated mock-Lie algebra over $K$ on generators $a, b, c$. Put
-$A := F_3 / F_3^9$, graded by total degree $1 \le d \le 8$.
+$3$-generated mock-Lie algebra over $K$ on generators $g_1 = a$, $g_2 = b$,
+$g_3 = c$. Put $A := F_3 / F_3^9$, graded by total degree $1 \le d \le 8$.
 \begin{enumerate}
 \item[(a)] \emph{(Structure of $A$.)} Over every field $K$ with
 $\ch K \neq 2, 3$, we have $\dim_K A = 52$ with palindromic Hilbert vector
-$(3, 6, 8, 9, 9, 8, 6, 3)$. The reduced basis has structure constants in
-$\Z[\tfrac{1}{2}]$ (denominators in $\{1, 2, 4\}$) and all Jacobi elimination
-pivots over $\Q$ have prime factors contained in $\{2, 3\}$.
+$(3, 6, 8, 9, 9, 8, 6, 3)$. The reduced basis constructed by exact elimination
+has structure constants in $\Z[\tfrac{1}{2}]$ (denominators in $\{1, 2, 4\}$),
+and all Jacobi elimination pivots (numerators and denominators) over $\Q$ have
+prime factors contained in $\{2, 3\}$.
 \item[(b)] \emph{($\GL_3(K)$-module structure of $A_8$.)} The top component
 $A_8$ is $3$-dimensional, supported strictly in multidegrees
-$(2,3,3)$, $(3,2,3)$, $(3,3,2)$ (each of dimension $1$), and spanned by
+$(2,3,3)$, $(3,2,3)$, $(3,3,2)$ (each of dimension $1$), and spanned by the
+ordered triple
 \[
 w_1 = G_8(b, c, a), \qquad
 w_2 = -G_8(a, c, b), \qquad
@@ -234,36 +250,39 @@ w_3 = G_8(a, b, c),
 \]
 which equal $-96$, $+96$, and $-96$ times the respective canonical basis
 elements (all nonzero since $96 = 2^5 \cdot 3$). As a $\GL_3(K)$-module on
-$V = K a \oplus K b \oplus K c$, we have $A_8 \cong (\det V)^3 \otimes V^*$;
+$V = Ka \oplus Kb \oplus Kc$, we have $A_8 \cong (\det V)^3 \otimes V^*$;
 consequently $A_8^* \cong (\det V)^{-3} \otimes V$, and $\SL_3(K)$ acts
 transitively on $A_8^* \setminus \{0\}$ over every field $K$ with
 $\ch K \neq 2, 3$.
-\item[(c)] \emph{(Maximal ideals avoiding $G_8$.)} For every nonzero linear
-functional $\phi \in A_8^*$, the unique largest $\Z$-graded ideal
+\item[(c)] \emph{(Maximal graded ideals avoiding a top functional.)} For every
+nonzero functional $\phi \in A_8^*$, the unique largest $\Z$-graded ideal
 $\Imax(\phi) \subset A$ with $\Imax(\phi)_8 \subseteq \ker(\phi)$ has exact
 dimension $8$, and $A / \Imax(\phi) \cong \M$ as $K$-algebras, where $\M$ is
 the $44$-dimensional Hentzel--Jacobs--Sverchkov algebra (with Hilbert vector
-$(3, 6, 8, 9, 8, 6, 3, 1)$ and $1$-dimensional center $Z(\M) = K e_{(3,3,2)}$).
-For the coordinate functional $\phi_3$ dual to $e_{(3,3,2)}$, the ideal
-$\Imax(\phi_3)$ is precisely the $8$-dimensional span of all basis elements of
-$c$-degree $3$.
-\item[(d)] \emph{(Unconditional minimality.)} Let $L$ be any mock-Lie algebra
-over $K$ ($\ch K \neq 2, 3$) satisfying $L^9 = 0$ on which $G_8$ does not
-vanish identically (with no grading hypothesis, no $3$-generator hypothesis,
-and no algebraic closure assumption). Then $\dim_K L \ge 44$. Moreover, if
-$\dim_K L = 44$, then for any triple $x, y, z \in L$ with $G_8(x, y, z) \neq 0$,
-we have $L = \langle x, y, z \rangle$ and the associated graded algebra
-$\gr(L)$ with respect to the descending power filtration $\{L^d\}_{d=1}^9$ is
-isomorphic to $\M$ over $K$ (in particular, if $L$ is $\Z$-graded with $x,y,z$
-homogeneous of degree $1$, then $L \cong \M$).
+$(3, 6, 8, 9, 8, 6, 3, 1)$ and $1$-dimensional annihilator center
+$Z(\M) = K e_{(3,3,2)}$). For the coordinate functional $\phi_3$ dual to
+$e_{(3,3,2)}$, the ideal $\Imax(\phi_3)$ is precisely the $8$-dimensional span
+of all basis elements of $c$-degree $3$.
+\item[(d)] \emph{(Minimality with no nilpotency-index hypothesis.)} Let $L$ be
+any mock-Lie algebra over $K$ ($\ch K \neq 2, 3$) on which $G_8$ does not
+vanish identically (with no nilpotency-index hypothesis, no grading hypothesis,
+no $3$-generator hypothesis, and no algebraic closure assumption). Then
+$\dim_K L \ge 44$. Moreover, if $\dim_K L = 44$, then $L^9 = 0$, and for any
+triple $x, y, z \in L$ with $G_8(x, y, z) \neq 0$, we have
+$L = \langle x, y, z \rangle$ and the associated graded algebra $\gr(L)$ with
+respect to the descending power filtration $\{L^d\}_{d=1}^9$ is isomorphic to
+$\M$ over $K$ (in particular, if $L$ is $\Z$-graded with $x,y,z$ homogeneous
+of degree $1$, then $L \cong \M$).
 \end{enumerate}
 \end{theorem}
 
-\begin{theorem}[Sharp degree-$6$ universal speciality; analytical soundness + exact $\Z$-dual certificates]\label{thm:deg6}
-Let $K$ be any field with $\ch K \neq 2, 3$, and let $\MLie = \MLie(x_1, \dots, x_n)$
-be the free mock-Lie algebra on $n$ generators over $K$. For every partition
-$\lambda \vdash d$ with $1 \le d \le 6$ (all $29$ partitions of $1, \dots, 6$,
-including all $11$ partitions of $6$), the canonical multidegree-$\lambda$ map
+\begin{theorem}[Degree-$6$ universal speciality]\label{thm:deg6}
+Let $K$ be any field with $\ch K \neq 2, 3$, let $n \ge 1$, and let
+$\MLie = \MLie(x_1, \dots, x_n)$ be the free mock-Lie algebra on $n$
+generators over $K$. For every partition $\lambda \vdash d$ with
+$1 \le d \le 6$ and $\ell(\lambda) \le n$ (covering all $29$ partitions of
+$1, \dots, 6$, including all $11$ partitions of $6$), the canonical
+multidegree-$\lambda$ map
 \[
 \MLie_\lambda \longrightarrow U(\MLie)_\lambda
 \]
@@ -274,47 +293,45 @@ with $c \le 7$ embeds faithfully into $U(N_{n,c})$ (i.e., is special) over
 every field $K$ with $\ch K \neq 2, 3$.
 \end{theorem}
 
-\subsection{Explicit attribution of verification layers}\label{sec:layers}
+\subsection{Attribution of verification layers}\label{sec:layers}
 
-To avoid any ambiguity regarding what is proved analytically, computationally,
-or in a proof assistant:
+To keep every claim precisely scoped:
 \begin{enumerate}
-\item \textbf{Purely analytical proofs (no computer required):} Theorem~\ref{thm:pbw}
+\item \textbf{Analytical proofs:} Theorem~\ref{thm:pbw}
 (Section~\ref{sec:pbw}), Theorem~\ref{thm:char3} (Section~\ref{sec:char3}),
-the descending-filtration reduction, $\SL_3(K)$-transitivity deduction, and
-equality-case associated-graded claim in Theorem~\ref{thm:min44}
-(Section~\ref{sec:min44}), the canonical presentation isomorphism
-$U(\MLie) \cong T / J$, the dual-certificate injectivity criterion, and the
-free-nilpotent corollary in Theorem~\ref{thm:deg6} (Section~\ref{sec:deg6}).
-\item \textbf{Exact zero-float finite computations (\texttt{verify\_zero\_float.py}, AST zero-float verified, plus \texttt{hp\_check.py} at 50-digit \texttt{mpmath} precision and \texttt{pytest -W error}):}
-the exact $\Z[\tfrac{1}{2}]$/$\Q$ construction of $A = F_3/F_3^9$ and its
-Jacobi pivot primes $\{2,3\}$; the identity $G_8 = 0$ on the free associative
-algebra; the evaluation $w_1 = -96 e_{(2,3,3)}$, $w_2 = 96 e_{(3,2,3)}$,
-$w_3 = -96 e_{(3,3,2)}$; the $S_3$ alternating signs and $\Z[t]$-polynomial
-identities for all $6$ elementary transvections $E_{ij}(t)$; the computation
-of $\Imax(\phi_3)$, $\dim \M = 44$, pivot primes $\{2\}$, and
-$\dim Z(\M) = 1$; the $29$ exact $\Z$-dual certificates $\Psi_\lambda$ for
-$1 \le d \le 6$ (checking $J_\lambda \Psi_\lambda = 0$ over $\Z$,
+the analytical transvection proof, annihilator-center deduction,
+finite-dimensional nilpotence lemma, descending-filtration reduction, and
+equality-case claim in Theorem~\ref{thm:min44} (Section~\ref{sec:min44}),
+the canonical enveloping presentation (Lemma~\ref{lem:env-pres}),
+dual-certificate soundness (Lemma~\ref{lem:dual-cert}), and free-nilpotent
+corollary in Theorem~\ref{thm:deg6} (Section~\ref{sec:deg6}).
+\item \textbf{Exact finite computations (\texttt{verify\_zero\_float.py} and \texttt{pytest -W error}):}
+the $\Z[\tfrac{1}{2}]$/$\Q$ construction of $A = F_3/F_3^9$ and its Jacobi
+pivot primes $\{2,3\}$; the free-associative check $H(X,Y,Z) - H(Z,Y,X) = 0$;
+the basis evaluations $w_1 = -96 e_{(2,3,3)}$, $w_2 = 96 e_{(3,2,3)}$,
+$w_3 = -96 e_{(3,3,2)}$; the signed permutation covariance of $(w_1,w_2,w_3)$
+and the $\Z[\tfrac{1}{2}][t]$ identities for all $6$ elementary transvections
+$E_{ij}(t)$; the backward-propagation computation for $\Imax(\phi_3)$ (pivot
+primes $\{2\}$) and $Z(\M) = \Q e_{(3,3,2)}$; the $29$ exact integer
+dual-certificate verifications for $1 \le d \le 6$ (checking
+$R_\lambda \Psi_\lambda = 0$ over $\Z$,
 $\det(M_\lambda^T \Psi_\lambda) \neq 0$ over $\Z$, and all Jacobi and
 determinant primes $\subseteq \{2,3\}$); the rank-$560$ check for
 $U(\M)_{(3,3,2)} = 0$ over $\Q$ and primes
 $\{5,7,11,13,17,19,23,10^9+7,10^9+9\}$; and the finite $\F_3$ associativity
-tables for $K[e]/(e^2 \mp e)$.
+tables for $K[e]/(e^2 \mp e)$. (A separate script \texttt{hp\_check.py}
+performs numerical sanity checks of dimension ratios using 50-digit
+\texttt{mpmath}, and is not part of any exact proof.)
 \item \textbf{Lean~4.36.0 pure-\texttt{Init} formalization (\texttt{lean/MockLiePBW.lean}):}
-$58$ audited declarations (listed verbatim in Appendix~\ref{app:lean}),
-compiled with \texttt{-DwarningAsError=true} and independently re-checked via
-\texttt{leanchecker --fresh}, using only standard axioms contained in
-$\{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$.
-Lean formalizes the abstract-field, all-dimension proofs of
-Theorem~\ref{thm:pbw} (polarization, cubic vanishing, linear independence,
-universal degree-$2$ obstruction, $2$-element straightening formula, and
-nonzero $2\times 2$ minor existence), the core characteristic-$3$ lemmas of
-Theorem~\ref{thm:char3}, and the structural bridge theorems of
-Theorems~\ref{thm:min44} and~\ref{thm:deg6} ($\SL_3(K)$ transitivity, Hilbert
-sums, descending-filtration bound, $\Imax$ ideal closure and containment,
-dual-certificate injectivity, and $96 = 2^5\cdot 3 \neq 0$). Lean does
-\emph{not} re-verify the finite matrix tables in~\texttt{verify\_zero\_float.py}
-nor the polarization-to-linearity step of Lemma~\ref{lem:quad}.
+$58$ audited declarations (listed with principal signatures in
+Appendix~\ref{app:lean}), compiled with \texttt{-DwarningAsError=true} and
+re-checked via \texttt{leanchecker --fresh}, using only standard axioms
+contained in $\{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$.
+Lean formalizes the abstract-field PBW obstruction theorems, the core
+characteristic-$3$ lemmas, and the structural bridge theorems; it does
+\emph{not} re-verify the finite matrix tables, the polarization-to-linearity
+step of Lemma~\ref{lem:quad}, the nilpotence lemma of
+Section~\ref{sec:min44}, or the induction of Lemma~\ref{lem:env-pres}.
 \end{enumerate}
 
 \section{Complete Resolution of the PBW Conjecture}\label{sec:pbw}
@@ -325,8 +342,8 @@ algebra defined by~\eqref{eq:env-rel}.
 
 \begin{lemma}[Universal degree-$2$ obstruction]\label{lem:obs}
 Let $K$ be any field with $\ch K \neq 2$, let $L$ be any mock-Lie algebra over
-$K$, and let $(A, \varphi)$ be any unital associative $K$-algebra with a
-$K$-linear map $\varphi : L \to A$ satisfying
+$K$, and let $(B, \varphi)$ be any unital associative $K$-algebra with a
+$K$-linear map $\varphi : L \to B$ satisfying
 $\varphi(x)\varphi(y) + \varphi(y)\varphi(x) = 2\varphi(x \circ y)$ and
 $\varphi(x)^2 = \varphi(x \circ x)$ for all $x, y \in L$. Then for every
 $a \in L$,
@@ -334,42 +351,41 @@ $a \in L$,
 \varphi(a)\,\varphi(a \circ a) = \varphi(a \circ (a \circ a)).
 \end{equation}
 If moreover $\ch K \neq 3$, then $a \circ (a \circ a) = 0$ in $L$ and hence
-$\varphi(a)\,\varphi(a \circ a) = 0$ in $A$.
+$\varphi(a)\,\varphi(a \circ a) = 0$ in $B$.
 \end{lemma}
 
 \begin{proof}
-By associativity of $A$ and the relation $\varphi(a)^2 = \varphi(a \circ a)$,
+By associativity of $B$ and $\varphi(a)^2 = \varphi(a \circ a)$,
 \[
 \varphi(a)\,\varphi(a \circ a)
 = \varphi(a)\,\varphi(a)^2
 = \varphi(a)^2\,\varphi(a)
 = \varphi(a \circ a)\,\varphi(a).
 \]
-On the other hand, applying the anticommutator relation to $x = a$ and
-$y = a \circ a$ gives
+Applying the anticommutator relation to $x = a$ and $y = a \circ a$ gives
 \[
 2\,\varphi(a)\,\varphi(a \circ a)
 = \varphi(a)\,\varphi(a \circ a) + \varphi(a \circ a)\,\varphi(a)
 = 2\,\varphi(a \circ (a \circ a)).
 \]
 Since $\ch K \neq 2$, cancelling $2$ yields~\eqref{eq:deg2-triple}. When
-$\ch K \neq 3$, setting $x = y = z = a$ in the Jacobi identity~\eqref{eq:mock-lie}
-gives $3\,((a \circ a) \circ a) = 0$, hence $a \circ (a \circ a) = 0$ by
+$\ch K \neq 3$, setting $x = y = z = a$ in~\eqref{eq:mock-lie} gives
+$3\,((a \circ a) \circ a) = 0$, hence $a \circ (a \circ a) = 0$ by
 commutativity, so~\eqref{eq:deg2-triple} reduces to
 $\varphi(a)\,\varphi(a \circ a) = 0$.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:pbw}]
-If $L$ is abelian, then the defining relations~\eqref{eq:env-rel} are
+If $L$ is abelian, the defining relations~\eqref{eq:env-rel} are
 $u\otimes v + v\otimes u = 0$ and $u\otimes u = 0$, so $U(L) = \bigwedge(L)$
-canonically as a graded algebra, and (b), (c), and (d) all hold. The
-implications (b)$\Rightarrow$(c) and (d)$\Rightarrow$(b) are immediate (since
-for any totally ordered basis, the ordered exterior monomials form a basis of
-$\bigwedge(L)$ and span the associated graded algebra $\gr\, U(L)$).
+canonically as a graded algebra, and (b), (c), and (d) hold. Clearly
+(b)$\Rightarrow$(c). For (d)$\Rightarrow$(b), the ordered exterior monomials
+form a basis of $\bigwedge(L) \cong \gr\, U(L)$; induction on filtration
+degree shows they span $U(L)$, and taking the highest nonzero degree term of
+any finite linear relation shows they are linearly independent.
 
-It remains to show that if $L$ is non-abelian, then both (c) and (d) fail
-(which yields (c)$\Rightarrow$(a) and (d)$\Rightarrow$(a)). Choose
-$x, y \in L$ with $x \circ y \neq 0$. By bilinearity and commutativity,
+It remains to show that if $L$ is non-abelian, then both (c) and (d) fail.
+Choose $x, y \in L$ with $x \circ y \neq 0$. By bilinearity and commutativity,
 \[
 (x + y) \circ (x + y) = x \circ x + 2(x \circ y) + y \circ y.
 \]
@@ -377,19 +393,19 @@ Since $\ch K \neq 2$, at least one element $a \in \{x, y, x + y\}$ satisfies
 $b := a \circ a \neq 0$. By the Jacobi identity with $(a, a, a)$ and
 $\ch K \neq 3$, we have $a \circ b = 0$.
 
-We claim that $a$ and $b$ are $K$-linearly independent. Suppose
-$c a + d b = 0$ for $c, d \in K$. Multiplying on the left by $a$ yields
+If $c a + d b = 0$ for $c, d \in K$, multiplying on the left by $a$ yields
 $c (a \circ a) + d (a \circ b) = c b = 0$. Since $b \neq 0$, this forces
-$c = 0$, and then $d b = 0$ forces $d = 0$.
+$c = 0$, and then $d b = 0$ forces $d = 0$. Thus $a$ and $b$ are $K$-linearly
+independent.
 
-By Lemma~\ref{lem:obs} applied to $(U(L), \iota)$, we obtain
+By Lemma~\ref{lem:obs} applied to $(U(L), \iota)$, we have
 $\iota(a)\iota(b) = 0$ in $U(L)$. In the canonical filtration
-$F_0 U(L) \subseteq F_1 U(L) \subseteq F_2 U(L) \subseteq \cdots$ generated by
-$\iota(L)$, the image of $a \wedge b \in \bigwedge^2(L)$ in
-$\gr_2 U(L) = F_2 U(L)/F_1 U(L)$ is the coset of $\iota(a)\iota(b) = 0$,
-whereas $a \wedge b \neq 0$ because $a$ and $b$ are linearly independent.
-Hence $\bigwedge^2(L) \twoheadrightarrow \gr_2 U(L)$ is not injective, so (d)
-fails.
+$F_0 U(L) \subseteq F_1 U(L) \subseteq F_2 U(L) \subseteq \cdots$ (where
+$F_0 U(L) = K\cdot 1$ and $F_1 U(L) = K\cdot 1 + \iota(L)$), the image of
+$a \wedge b \in \bigwedge^2(L)$ in $\gr_2 U(L) = F_2 U(L)/F_1 U(L)$ is the
+coset of $\iota(a)\iota(b) = 0$, whereas $a \wedge b \neq 0$ because $a$ and
+$b$ are linearly independent. Hence $\bigwedge^2(L) \twoheadrightarrow \gr_2 U(L)$
+is not injective, so (d) fails.
 
 Finally, let $\{x_i\}_{i \in I}$ be any totally ordered $K$-basis of $L$.
 Write $a = \sum_{s=1}^m \alpha_s x_{i_s}$ and $b = \sum_{s=1}^m \beta_s x_{i_s}$
@@ -405,23 +421,21 @@ for $s < t$ and $\iota(x_{i_s})^2 = \iota(x_{i_s}\circ x_{i_s})$ yields
 The last two sums lie in $\iota(L) = \operatorname{span}_K\{\iota(x_i) : i \in I\}$,
 so expanding them in the basis $\{x_i\}_{i\in I}$ expresses~\eqref{eq:pbw-rel}
 as a finite linear relation among ordered monomials of degree at most $2$.
-Because $a$ and $b$ are linearly independent, the coordinate vectors
-$(\alpha_1, \dots, \alpha_m)$ and $(\beta_1, \dots, \beta_m)$ are linearly
-independent, so there exists a pair $s < t$ with
-$\alpha_s \beta_t - \alpha_t \beta_s \neq 0$ (explicitly, pick $s_0$ with
+Because $a$ and $b$ are linearly independent, pick $s_0$ with
 $\alpha_{s_0} \neq 0$; if $\alpha_{s_0}\beta_t - \alpha_t\beta_{s_0} = 0$ for
-all $t$, then $(-\beta_{s_0})a + \alpha_{s_0}b = 0$, contradicting
-independence). Thus (c) fails for every totally ordered basis of $L$.
+all $t$, then $(-\beta_{s_0})a + \alpha_{s_0}b = 0$, a contradiction. Thus
+some pair $s < t$ satisfies $\alpha_s \beta_t - \alpha_t \beta_s \neq 0$, and
+(c) fails for every totally ordered basis of $L$.
 \end{proof}
 
-\begin{remark}[Infinite-dimensionality and relation to Shestakov's theorem]
+\begin{remark}[Infinite dimension and Shestakov's theorem]
 In Theorem~2.2 of~\cite{Zusmanovich2017}, Shestakov proved the
 finite-dimensional case by choosing a basis starting with $x_1 = x_2^{\circ 2}$,
-$x_2$, and bounding $\dim U(L) \le 3\cdot 2^{n-2} < 2^n$. That counting
-argument cannot detect failure of PBW when $\dim L = \infty$ or for an
-arbitrary pre-assigned basis ordering. Theorem~\ref{thm:pbw} removes both
-restrictions simultaneously by exhibiting the explicit universal relation
-$\iota(a)\iota(a^{\circ 2}) = 0$ in degree $2$.
+$x_2$ and bounding $\dim U(L) \le 3\cdot 2^{n-2} < 2^n$, which already rules
+out any ordered basis of cardinality $2^n$ when $\dim L = n < \infty$. The
+additional content of Theorem~\ref{thm:pbw} is the extension to arbitrary
+infinite-dimensional mock-Lie algebras and the explicit universal degree-$2$
+relation $\iota(a)\iota(a^{\circ 2}) = 0$ valid in every ordered basis.
 \end{remark}
 
 \section{Complete Characteristic-3 Classification}\label{sec:char3}
@@ -430,9 +444,8 @@ In characteristic $3$, the identity $3((a \circ a)\circ a) = 0$ vanishes
 trivially, so every commutative associative algebra satisfies the Jacobi
 identity. In particular, the one-dimensional idempotent algebra $Ke$ with
 $e \circ e = e$ is a non-abelian mock-Lie algebra over every field $K$ with
-$\ch K = 3$. We show that this is the \emph{only} exception to PBW in
-characteristic $3$, in all dimensions (finite or infinite, and even over the
-prime field $\F_3$).
+$\ch K = 3$. We show that it is the unique exception to PBW in characteristic
+$3$, in all dimensions (including over $\F_3$).
 
 \begin{lemma}[Quadratic commutative algebras over arbitrary fields with $\ch K \neq 2$]\label{lem:quad}
 Let $K$ be any field with $\ch K \neq 2$ (possibly finite), and let $L$ be any
@@ -456,9 +469,8 @@ $(x + y) \circ (x + y) = \lambda(x+y)(x+y)$ gives
 \begin{equation}\label{eq:quad-exp}
 2(x \circ y) = (\lambda(x+y) - \lambda(x))\,x + (\lambda(x+y) - \lambda(y))\,y.
 \end{equation}
-Since $\ch K \neq 2$, we have $2 \in K^\times$, so $x$ and $2y$ are also
-linearly independent. Replacing $y$ by $2y$ in~\eqref{eq:quad-exp} and using
-$\lambda(2y) = 2\lambda(y)$ gives
+Since $\ch K \neq 2$, $x$ and $2y$ are also linearly independent. Replacing $y$
+by $2y$ in~\eqref{eq:quad-exp} and using $\lambda(2y) = 2\lambda(y)$ gives
 \[
 4(x \circ y) = (\lambda(x+2y) - \lambda(x))\,x + 2(\lambda(x+2y) - 2\lambda(y))\,y.
 \]
@@ -486,23 +498,23 @@ $\iota(x)^2 = \iota(x\circ x)$.
 
 If $L$ is abelian, PBW holds as in Theorem~\ref{thm:pbw}. If $L = Ke$ with
 $e \circ e = e$, then $J(e,e,e) = 3e = 0$, so $L$ is a non-abelian mock-Lie
-algebra. Its universal enveloping algebra is $U(Ke) = K[e]/(e^2 - e)$: indeed,
-for any $x = c e, y = d e \in Ke$, we have
-$xy + yx = 2cd\, e^2 = 2cd\, e = 2(x\circ y)$ and $x^2 = c^2 e = x \circ x$.
-The ordered monomials $\{1, \iota(e)\}$ clearly form a $K$-basis of
-$K[e]/(e^2 - e)$, so PBW holds in all senses (b), (c), (d).
+algebra. Its universal enveloping algebra is $U(Ke) = K[e]/(e^2 - e)$: for any
+$x = ce, y = de \in Ke$, we have $xy + yx = 2cd\, e^2 = 2cd\, e = 2(x\circ y)$
+and $x^2 = c^2 e = x \circ x$. The ordered monomials $\{1, \iota(e)\}$ form a
+$K$-basis of $K[e]/(e^2 - e)$, so PBW holds in all senses (b), (c), (d).
 
-Conversely, suppose $L$ is non-abelian and not isomorphic to $(Ke, e\circ e = e)$.
+Conversely, suppose $L$ is non-abelian and not isomorphic to
+$(Ke, e\circ e = e)$.
 \emph{Case 1:} There exists $a \in L$ such that $a$ and $b := a \circ a$ are
 $K$-linearly independent. By Lemma~\ref{lem:obs} (which requires only
 $\ch K \neq 2$), we have
 \[
 \iota(a)\iota(b) - \iota(a \circ b) = 0 \quad \text{in } U(L).
 \]
-Since $\iota(a \circ b) \in \iota(L) = F_1 U(L)$, the image of $a \wedge b \neq 0$
-in $\gr_2 U(L)$ vanishes, and expanding $a, b$ in any totally ordered basis
-gives the exact same degree-$2$ relation~\eqref{eq:pbw-rel} with the extra
-degree-$1$ term $-\iota(a \circ b) \in \iota(L)$ and a nonzero $2\times 2$
+Since $\iota(a \circ b) \in \iota(L) \subseteq F_1 U(L)$, the image of
+$a \wedge b \neq 0$ in $\gr_2 U(L)$ vanishes, and expanding $a, b$ in any
+totally ordered basis gives the degree-$2$ relation~\eqref{eq:pbw-rel} with
+the extra term $-\iota(a \circ b) \in \iota(L)$ and a nonzero $2\times 2$
 minor $\alpha_s\beta_t - \alpha_t\beta_s \neq 0$. Hence (c) and (d) fail.
 
 \emph{Case 2:} For every $x \in L$, the elements $x$ and $x \circ x$ are
@@ -519,78 +531,96 @@ because $4 = 1$ in characteristic $3$. Thus $\ker \alpha = 0$, so $L = Ka$.
 Setting $e := 2a = -a$, we have $e \circ e = 4(a \circ a) = 8a = 2a = e$, so
 $L \cong Ke$, contradicting our hypothesis.
 
-Finally, consider the unhalved convention
+Finally, under the unhalved convention
 $\iota(x)\iota(y) + \iota(y)\iota(x) = \iota(x \circ y)$ and
-$\iota(x)^2 = 2^{-1}\iota(x\circ x) = -\iota(x\circ x)$. For $L = Ke$ with
-$e\circ e = e$, we get $U_{\mathrm{unh}}(Ke) = K[e]/(e^2 + e)$ with basis
-$\{1, \iota(e)\}$, since $xy + yx = 2cd\, e^2 = -2cd\, e = cd\, e = x\circ y$.
-In Case~1, associativity gives $\iota(a)\iota(b) = \iota(b)\iota(a)$, and
-$\iota(a)\iota(b) + \iota(b)\iota(a) = \iota(a\circ b)$ yields
-$2\iota(a)\iota(b) = \iota(a\circ b)$, i.e.,
-$\iota(a)\iota(b) + \iota(a\circ b) = 0$, which again yields a nonzero
-degree-$2$ PBW obstruction in every ordered basis and in $\gr_2 U_{\mathrm{unh}}(L)$.
-Case~2 depends only on the mock-Lie axioms and is unchanged.
+$\iota(x)^2 = 2^{-1}\iota(x\circ x) = -\iota(x\circ x)$, the two enveloping
+algebras are filtered-isomorphic via rescaling the generators by $2$ (a unit
+in characteristic $3$): for $L = Ke$ we get $U_{\mathrm{unh}}(Ke) = K[e]/(e^2 + e)$
+with basis $\{1, \iota(e)\}$, and in Case~1 we get
+$\iota(a)\iota(b) + \iota(a\circ b) = 0$ with the same degree-$2$ obstruction.
+Case~2 uses only the mock-Lie axioms and is unchanged.
 \end{proof}
 
 \begin{remark}[Characteristic $2$]\label{rem:char2}
-When $\ch K = 2$, the term $2(u\circ v)$ vanishes identically, so the standard
-relation $u\otimes v + v\otimes u - 2(u\circ v)$ collapses to the exterior
-algebra relation $u\otimes v + v\otimes u = 0$, for which PBW holds trivially
-for every algebra (independently of multiplication). Under the alternative
-relation $u\otimes v + v\otimes u = u\circ v$ with $u\otimes u = 0$, a
-commutative algebra admitting an embedding is a characteristic-$2$ Lie algebra
-(since $x\circ x = 0$), which lies outside the scope of Conjecture~2.1
-of~\cite{Zusmanovich2017} (whose standing assumption is $\ch K \neq 2, 3$).
+Characteristic $2$ lies outside the standing assumption $\ch K \neq 2, 3$
+of~\cite{Zusmanovich2017}, and the different ways of specializing the
+enveloping relations behave very differently:
+\begin{itemize}
+\item Retaining both relations in~\eqref{eq:env-rel}, the first reduces to
+$u\otimes v + v\otimes u = 0$ (enforcing commutativity), while the second
+remains $u\otimes u = u\circ u$. For any basis $\{x_i\}_{i\in I}$ with
+$x_i \circ x_i = \sum_j c_{ij} x_j$, this yields the commutative quotient
+$K[X_i : i\in I] / \langle X_i^2 - \sum_j c_{ij} X_j \rangle$. Because the
+leading monomials $X_i^2$ in a degree-compatible order are pairwise coprime,
+reduction terminates with the squarefree monomials as a $K$-basis (so the
+squarefree PBW statement holds for every algebra).
+\item By contrast, imposing the unhalved relation
+$u\otimes v + v\otimes u = u\circ v$ together with $u\otimes u = 0$ forces
+(by polarization) $\iota(u)\iota(v) + \iota(v)\iota(u) = 0$, and hence
+$\iota(u\circ v) = 0$ for all $u, v \in L$; thus only abelian algebras embed
+into such an enveloping algebra.
+\end{itemize}
 \end{remark}
 
-\section{Sharp Unconditional Minimality of \texorpdfstring{$\dim 44$}{dim 44} for Glennie's Identity}\label{sec:min44}
+\section{Minimality of \texorpdfstring{$\dim 44$}{dim 44} for Glennie's Identity}\label{sec:min44}
 
 Throughout this section, let $K$ be any field with $\ch K \neq 2, 3$. Let
 $F_3$ be the free $3$-generated mock-Lie algebra over $K$ on generators
-$a, b, c$, and set $A := F_3 / F_3^9$. Because the mock-Lie axioms are
-multihomogeneous, $A$ carries both a $\Z_{\ge 1}^3$-grading and a total-degree
-$\Z$-grading $A = \bigoplus_{d=1}^8 A_d$.
+$g_1 = a$, $g_2 = b$, $g_3 = c$, and set $A := F_3 / F_3^9$. Because the
+mock-Lie axioms are multihomogeneous, $A$ carries both a
+$(\Z_{\ge 0}^3 \setminus \{(0,0,0)\})$-grading and a total-degree $\Z$-grading
+$A = \bigoplus_{d=1}^8 A_d$.
 
 \subsection{Exact structure of \texorpdfstring{$A = F_3/F_3^9$}{A = F3/F3^9} and \texorpdfstring{$\GL_3(K)$}{GL3(K)}-action on \texorpdfstring{$A_8$}{A8}}
 
-Constructing $A$ inductively by total degree $d = 1, \dots, 8$ via exact
-rational reduced row echelon form (RREF) of the Jacobi relations in
-\texttt{verify\_zero\_float.py} yields:
+We construct $A$ inductively by total degree $d = 1, \dots, 8$ (and by
+multidegree within each total degree): in degree $1$ we take the free
+generators $a, b, c$; in degree $d \ge 2$ we start with the unordered pairs of
+previously constructed basis elements whose multidegrees sum to the target
+multidegree (imposing commutativity), evaluate all homogeneous Jacobi triples
+of total degree $d$ using the reduced lower-degree multiplication tables, and
+reduce via exact rational RREF. In \texttt{verify\_zero\_float.py}:
 \begin{itemize}
 \item $\dim_\Q A = 52$, with palindromic total-degree Hilbert vector
 $(3, 6, 8, 9, 9, 8, 6, 3)$;
 \item every structure constant in the resulting basis lies in
-$\Z[\tfrac{1}{2}]$, with denominators exclusively in $\{1, 2, 4\}$;
-\item every Jacobi elimination pivot encountered over $\Q$ has prime factors
-strictly contained in $\{2, 3\}$ (so the RREF carries over unchanged modulo
-every prime $p \ge 5$, and any $\Q$-linear dependence among Jacobi relations
-with $\Z[\tfrac{1}{6}]$-coefficients reduces to a dependence over $\F_p$).
+$\Z[\tfrac{1}{2}]$, with denominators in $\{1, 2, 4\}$;
+\item both the numerator and denominator of every Jacobi elimination pivot
+encountered over $\Q$ have prime factors contained in $\{2, 3\}$.
 \end{itemize}
-Thus $\dim_K A = 52$ with Hilbert vector $(3, 6, 8, 9, 9, 8, 6, 3)$ over every
-field $K$ with $\ch K \neq 2, 3$. This proves Theorem~\ref{thm:min44}(a).
+Because every elimination step uses only units of $\Z[\tfrac{1}{6}]$ as
+pivots, the entire reduced multiplication table and RREF basis specialize
+without rank change modulo every prime $p \ge 5$, proving $\dim_K A = 52$ with
+Hilbert vector $(3, 6, 8, 9, 9, 8, 6, 3)$ over every field $K$ with
+$\ch K \neq 2, 3$. This establishes Theorem~\ref{thm:min44}(a).
 
 In degree $8$, the only nonzero multidegrees of $A$ are $(2,3,3)$, $(3,2,3)$,
 and $(3,3,2)$, each of dimension $1$ (Table~\ref{tab:A-and-M}). First,
 \texttt{verify\_zero\_float.py} verifies directly in the free associative
 algebra (under $X \bullet Y = \tfrac{1}{2}(XY + YX)$) that
-$H(X, Y, Z) - H(Z, Y, X) = 0$ identically, confirming~\eqref{eq:glennie-H}.
-Evaluating $G_8$ from~\eqref{eq:glennie-G8} in $A$ using the mock-Lie triple
-product simplification $\{X, Y, Z\} = -2\, Y \circ (Z \circ X)$ yields
+$H(X, Y, Z) - H(Z, Y, X) = 0$ identically; indeed, substituting
+$\{X,Y,Z\} = \tfrac{1}{2}(XYZ+ZYX)$ into~\eqref{eq:glennie-H} yields
+$H(X,Y,Z) = \tfrac{1}{2}(ZXYXZYZX + XZYZXYXZ)$, which is manifestly symmetric
+under swapping $X$ and $Z$. Evaluating $G_8$ from~\eqref{eq:glennie-G8} in $A$
+via $\{X, Y, Z\} = -2\, Y \circ (Z \circ X)$ yields
 \[
 w_1 := G_8(b, c, a) = -96\, e_{(2,3,3)}, \qquad
 w_2 := -G_8(a, c, b) = 96\, e_{(3,2,3)}, \qquad
-w_3 := G_8(a, b, c) = -96\, e_{(3,3,2)}.
+w_3 := G_8(a, b, c) = -96\, e_{(3,3,2)},
 \]
-Since $96 = 2^5 \cdot 3$ is invertible in every field $K$ with
-$\ch K \neq 2, 3$, the triple $(w_1, w_2, w_3)$ is a $K$-basis of $A_8$.
+where $e_{(2,3,3)}, e_{(3,2,3)}, e_{(3,3,2)}$ denote the canonical basis
+elements produced by the degree-by-degree elimination of
+\texttt{verify\_zero\_float.py}. Since $96 = 2^5 \cdot 3$ is invertible in
+every field $K$ with $\ch K \neq 2, 3$, $(w_1, w_2, w_3)$ is a $K$-basis of
+$A_8$.
 
 \begin{table}[t]
 \centering
 \caption{Total-degree Hilbert vectors of $A = F_3/F_3^9$ ($\dim 52$),
 $\M = A/\Imax(\phi_3)$ ($\dim 44$), and the $8$-dimensional kernel
-$\Imax(\phi_3)$ over every field $K$ with $\ch K \neq 2, 3$ (computed by
-\texttt{verify\_zero\_float.py}, pivot primes $\subseteq \{2,3\}$ for $A$ and
-$\{2\}$ for $\Imax(\phi_3)$).}
+$\Imax(\phi_3)$ over every field $K$ with $\ch K \neq 2, 3$ (computed in
+\texttt{verify\_zero\_float.py}; Jacobi pivot primes contained in $\{2,3\}$ for
+$A$ and $\{2\}$ for $\Imax(\phi_3)$).}
 \label{tab:A-and-M}
 \begin{tabular}{@{}lccccccccc@{}}
 \toprule
@@ -603,124 +633,245 @@ $\Imax(\phi_3)$ ($\deg_c = 3$) & $0$ & $0$ & $0$ & $0$ & $1$ & $2$ & $3$ & $2$ &
 \end{tabular}
 \end{table}
 
-To determine the $\GL_3(K)$-representation on $A_8$ over every field $K$ with
-$\ch K \neq 2, 3$ (with no infinite-field or Zariski-density assumption),
-\texttt{verify\_zero\_float.py} verifies exact polynomial identities over
-$\Z[\tfrac{1}{2}][t]$:
+We now determine the $\GL_3(K)$-representation on $A_8$ over every field $K$
+with $\ch K \neq 2, 3$ (with no infinite-field or Zariski-density hypothesis).
+Notice that $w_i = (-1)^{i-1} G_8(g_1, \dots, \widehat{g_i}, \dots, g_3, g_i)$,
+where the two retained arguments appear in their original order:
 \begin{enumerate}
-\item \emph{Symmetric group $S_3$:} $G_8(x, y, z)$ is completely alternating
-under all $6$ permutations of $(x, y, z)$, so every permutation matrix
-$\pi \in S_3 \subset \GL_3(K)$ acts on $(w_1, w_2, w_3)$ via
-$(\det \pi)^3 (\pi^{-1})^T = \operatorname{cof}(\pi)$ (since the signs in
-$w_1 = G_8(b,c,a)$, $w_2 = -G_8(a,c,b)$, $w_3 = G_8(a,b,c)$ precisely absorb
-the permutation signs).
+\item \emph{Signed permutation covariance under $S_3$:} Because
+$G_8(x, y, z) = H(x, z, y) - H(y, z, x)$ is skew-symmetric in its first two
+arguments, every transposition in $S_3$ acts on the ordered triple
+$(w_1, w_2, w_3)$ by swapping the corresponding two basis elements with a
+minus sign. Since $\det(\pi) = -1$ and $(\pi^{-1})^T = \pi$ for a
+transposition, every permutation matrix $\pi \in S_3 \subset \GL_3(K)$ acts on
+$(w_1, w_2, w_3)$ via $\operatorname{cof}(\pi) = (\det \pi)^3 (\pi^{-1})^T$.
+(All $6$ permutation identities are also cross-checked in
+\texttt{verify\_zero\_float.py}.)
 \item \emph{Diagonal torus:} By multihomogeneity $(2,3,3)$, $(3,2,3)$,
 $(3,3,2)$, any diagonal matrix $D = \operatorname{diag}(\lambda_1, \lambda_2, \lambda_3)$
-acts as $\operatorname{diag}(\lambda_1^2\lambda_2^3\lambda_3^3,\,
+acts on $(w_1, w_2, w_3)$ as
+$\operatorname{diag}(\lambda_1^2\lambda_2^3\lambda_3^3,\,
 \lambda_1^3\lambda_2^2\lambda_3^3,\, \lambda_1^3\lambda_2^3\lambda_3^2)
 = (\det D)^3 (D^{-1})^T$.
-\item \emph{Elementary transvections:} For all $6$ pairs $i \neq j$ in
-$\{1, 2, 3\}$, the substitution $g_{ij}(t) = I + t E_{ij}$ sending
-$g_j \mapsto g_j + t g_i$ (where $(g_1, g_2, g_3) = (a, b, c)$) acts on the
-basis $(w_1, w_2, w_3)$ by $w_i \mapsto w_i - t w_j$ while fixing the other
-two basis vectors. In matrix form on $(w_1, w_2, w_3)$, this is exactly
-$I - t E_{ji} = \operatorname{cof}(g_{ij}(t)) = (\det g_{ij}(t))^3 (g_{ij}(t)^{-1})^T$.
+\item \emph{Elementary transvections (analytical proof):} Let
+$T_{12}(t) = I + t E_{12}$ send $b \mapsto b + ta$ while fixing $a$ and $c$.
+Because $A_8$ is supported strictly in multidegrees $(2,3,3)$, $(3,2,3)$,
+$(3,3,2)$, expanding $T_{12}(t) w_i$ by multidegree shows that $w_2$ and $w_3$
+are fixed and
+\[
+T_{12}(t) w_1 = w_1 + \gamma t w_2
+\]
+for some scalar $\gamma \in K$ (all higher powers of $t$ lie in multidegrees
+absent from $A_8$). Conjugating by the transposition swapping $a$ and $b$
+(using signed permutation covariance) gives $T_{21}(t) w_2 = w_2 + \gamma t w_1$
+while fixing $w_1$ and $w_3$. Setting
+$N := T_{12}(1) T_{21}(-1) T_{12}(1)$, direct action on the generators gives
+$N(a) = -b$, $N(b) = a$, $N(c) = c$, so by definition
+$N w_2 = -G_8(-b, c, a) = G_8(b, c, a) = w_1$ (since $G_8$ has degree $3$ in
+its first argument and $(-1)^3 = -1$). On the other hand, computing with
+$\gamma$ gives
+\[
+N w_2 = T_{12}(1) T_{21}(-1) w_2 = T_{12}(1)(w_2 - \gamma w_1)
+      = -\gamma w_1 + (1 - \gamma^2) w_2.
+\]
+Comparing coefficients yields $\gamma = -1$. Thus $T_{12}(t)$ acts on
+$(w_1, w_2, w_3)$ as $I - t E_{21} = (\det T_{12}(t))^3 (T_{12}(t)^{-1})^T$.
+Conjugating by $S_3$ establishes the exact same formula for all $6$
+elementary transvections $T_{ij}(t) = I + t E_{ij}$ ($i \neq j$, $t \in K$).
+(All $6$ identities are independently verified over $\Z[\tfrac{1}{2}][t]$ in
+\texttt{verify\_zero\_float.py}.)
 \end{enumerate}
 Because $\SL_3(K)$ is generated over every field $K$ by the elementary
 transvections $I + t E_{ij}$ ($i \neq j$, $t \in K$) and
 $\GL_3(K) = \SL_3(K) \cdot \{\operatorname{diag}(1,1,\lambda) : \lambda \in K^\times\}$,
-it follows that the map $g \mapsto (\det g)^3 (g^{-1})^T$ gives the exact
-action of $\GL_3(K)$ on $A_8$ over every field $K$ with $\ch K \neq 2, 3$.
-Therefore $A_8 \cong (\det V)^3 \otimes V^*$ as $\GL_3(K)$-modules. Passing to
-the dual module yields $A_8^* \cong (\det V)^{-3} \otimes V$; in particular,
+the exact action of $\GL_3(K)$ on $A_8$ is $g \mapsto (\det g)^3 (g^{-1})^T$,
+i.e., $A_8 \cong (\det V)^3 \otimes V^*$ over every field $K$ with
+$\ch K \neq 2, 3$. Dualizing gives $A_8^* \cong (\det V)^{-3} \otimes V$;
 restricting to $\SL_3(K)$ gives the standard $3$-dimensional representation
-$V$, which is transitive on $V \setminus \{0\}$ over every field $K$ (proved
-explicitly in Lean as \texttt{sl3\_transitive\_nonzero}). This establishes
-Theorem~\ref{thm:min44}(b).
+$V$, which is transitive on $V \setminus \{0\}$ over every field $K$
+(formalized explicitly in Lean as \texttt{sl3\_transitive\_nonzero}). This
+proves Theorem~\ref{thm:min44}(b).
 
-\subsection{Unique maximal ideal \texorpdfstring{$\Imax(\phi)$}{Imax(phi)} and unconditional bound \texorpdfstring{$\dim L \ge 44$}{dim L >= 44}}
+\subsection{Maximal ideal \texorpdfstring{$\Imax(\phi)$}{Imax(phi)}, annihilator center, and dimension bound \texorpdfstring{$\dim L \ge 44$}{dim L >= 44}}
 
-For any nonzero functional $\phi \in A_8^*$, define
+Let $\pr_8 : A \to A_8$ denote the homogeneous projection onto degree $8$. For
+any nonzero functional $\phi \in A_8^*$, set $\widehat{\phi} := \phi \circ \pr_8
+\in A^*$, write $R_y(x) := x \circ y$ for multiplication by $y \in A$, and
+define
 \begin{equation}\label{eq:imax-def}
-\Imax(\phi) := \bigl\{ x \in A : \phi(\text{every iterated product } x \circ y_1 \circ \dots \circ y_r \text{ in } A_8) = 0 \bigr\},
+\Imax(\phi) :=
+\bigcap_{\substack{r \ge 0 \\ y_1, \dots, y_r \in A}}
+\ker\bigl(\widehat{\phi}\, R_{y_r} \cdots R_{y_1}\bigr).
 \end{equation}
-where the empty product ($r = 0$) is included, so $\Imax(\phi)_8 = \ker(\phi)$.
-Because $A$ is commutative and $\Z$-graded, $\Imax(\phi)$ is a $\Z$-graded
-ideal of $A$ containing every $\Z$-graded ideal $I \subset A$ with
-$I_8 \subseteq \ker(\phi)$ (formalized in Lean as \texttt{imax\_mul\_closed},
-\texttt{imax\_top\_in\_ker}, and \texttt{ideal\_subset\_imax}).
+As an intersection of linear subspaces, $\Imax(\phi)$ is a linear subspace of
+$A$. Appending any multiplication operator $R_y$ shows that $\Imax(\phi)$ is
+an ideal of $A$ (since $A$ is commutative). Because the operators $R_{y_j}$
+may be restricted to homogeneous elements and $\pr_8$ selects a single
+total-degree component, $\Imax(\phi)$ is $\Z$-graded, with degree-$8$
+component $\Imax(\phi)_8 = \ker(\phi)$ and recursive characterization
+\[
+\Imax(\phi)_8 = \ker(\phi), \qquad
+\Imax(\phi)_d = \bigl\{ x \in A_d : x \circ A_j \subseteq \Imax(\phi)_{d+j}
+\text{ for all } 1 \le j \le 8 - d \bigr\}.
+\]
+Moreover, every $\Z$-graded ideal $I \subset A$ with $I_8 \subseteq \ker(\phi)$
+is contained in $\Imax(\phi)$ (formalized for iterated multiplication in Lean
+as \texttt{imax\_mul\_closed}, \texttt{imax\_top\_in\_ker}, and
+\texttt{ideal\_subset\_imax}).
 
 Consider the coordinate functional $\phi_3 \in A_8^*$ defined by
 $\phi_3(e_{(3,3,2)}) = 1$ and $\phi_3(e_{(2,3,3)}) = \phi_3(e_{(3,2,3)}) = 0$.
 In the exact computation of~\texttt{verify\_zero\_float.py}:
 \begin{itemize}
-\item The $8$ nonzero basis elements of $A$ with multidegree not bounded by
-$(3, 3, 2)$ are precisely the $8$ one-dimensional multidegrees
+\item The $8$ nonzero basis elements of $A$ whose multidegrees are not
+bounded above by $(3, 3, 2)$ are precisely the $8$ one-dimensional
+multidegrees
 \[
 (1,1,3),\; (1,2,3),\; (2,1,3),\; (1,3,3),\; (2,2,3),\; (3,1,3),\; (2,3,3),\; (3,2,3),
 \]
-all of which have $c$-degree $3$. By additivity of $c$-degree, no product of
-such an element with elements of $A$ can land in $A_{(3,3,2)}$; hence all $8$
-lie in $\Imax(\phi_3)$, giving $\dim_K \Imax(\phi_3) \ge 8$ and
+all of which have $c$-degree $3$. By additivity of $c$-degree, no iterated
+product of such an element with elements of $A$ can land in $A_{(3,3,2)}$;
+hence all $8$ lie in $\Imax(\phi_3)$, giving $\dim_K \Imax(\phi_3) \ge 8$ and
 $\dim_K(A/\Imax(\phi_3)) \le 44$ over every field $K$.
-\item Conversely, backward propagation of $\phi_3$ from degree $(3,3,2)$ yields
-$44$ linearly independent linear functionals in $\Imax(\phi_3)^\perp$ whose
-pivot primes lie strictly in $\{2\}$. Hence $\dim_K(A/\Imax(\phi_3)) \ge 44$
-over every field $K$ with $\ch K \neq 2, 3$.
+\item Conversely, backward propagation of $\phi_3$ from degree $(3,3,2)$ via
+the recursive characterization produces $44$ linearly independent functionals
+in $\Imax(\phi_3)^\perp$ whose elimination pivots (numerators and
+denominators) have prime factors contained in $\{2\}$. Hence
+$\dim_K(A/\Imax(\phi_3)) \ge 44$ over every field $K$ with $\ch K \neq 2, 3$.
 \end{itemize}
-Combining the two inequalities gives $\dim_K \Imax(\phi_3) = 8$ and
-$\dim_K(A/\Imax(\phi_3)) = 44$ over every field $K$ with $\ch K \neq 2, 3$.
-Moreover, $A/\Imax(\phi_3)$ is precisely the quotient of $F_3$ by all words of
-multidegree not bounded by $(3,3,2)$ (i.e., the $44$-dimensional
-Hentzel--Jacobs--Sverchkov algebra $\M$), with Hilbert vector
-$(3,6,8,9,8,6,3,1)$ and $1$-dimensional center $Z(\M) = K e_{(3,3,2)}$
-(confirmed over $\Q$ in \texttt{verify\_zero\_float.py}).
-By $\SL_3(K)$-transitivity on $A_8^* \setminus \{0\}$ (Theorem~\ref{thm:min44}(b)),
-for every nonzero $\phi \in A_8^*$ there exists $g \in \SL_3(K)$ such that
-$g^*\phi$ is a nonzero scalar multiple of $\phi_3$. The induced algebra
-automorphism $g$ of $A$ maps $\Imax(\phi_3)$ isomorphically onto $\Imax(\phi)$,
-proving $\dim_K \Imax(\phi) = 8$ and $A/\Imax(\phi) \cong \M$ as $K$-algebras.
-This completes Theorem~\ref{thm:min44}(c).
+Combining both bounds yields $\dim_K \Imax(\phi_3) = 8$ and
+$\dim_K(A/\Imax(\phi_3)) = 44$ over every field $K$ with $\ch K \neq 2, 3$,
+with $\Imax(\phi_3)$ equal to the $8$-dimensional span of all $c$-degree-$3$
+basis elements. Therefore $A/\Imax(\phi_3)$ is precisely the quotient of $F_3$
+by all words of multidegree not bounded by $(3,3,2)$, i.e., the
+$44$-dimensional Hentzel--Jacobs--Sverchkov algebra $\M$~\cite{HJS1997,Zusmanovich2017},
+with Hilbert vector $(3,6,8,9,8,6,3,1)$.
+
+Its annihilator center $Z(\M) = \{z \in \M : z \circ \M = 0\}$ equals
+$K e_{(3,3,2)}$ over every field $K$ with $\ch K \neq 2, 3$: the degree-$8$
+component $\M_8 = K e_{(3,3,2)}$ annihilates $\M$ because $\M^9 = 0$, while
+any nonzero homogeneous element $\bar{z} \in \M_d$ ($d \le 7$) with
+$\bar{z} \circ \M = 0$ would have a homogeneous lift $z \in A_d$ satisfying
+$z \circ A_j \subseteq \Imax(\phi_3)_{d+j}$ for all $j$, forcing
+$z \in \Imax(\phi_3)_d$ and hence $\bar{z} = 0$, a contradiction. (This was
+also independently checked over $\Q$ in \texttt{verify\_zero\_float.py}.)
+
+For any nonzero $\phi \in A_8^*$, $\SL_3(K)$-transitivity on
+$A_8^* \setminus \{0\}$ gives $g \in \SL_3(K)$ such that the pullback
+$g^*\phi$ (defined by $(g^*\phi)(w) = \phi(g \cdot w)$) is a nonzero scalar
+multiple of $\phi_3$. The induced algebra automorphism $g$ of $A$ satisfies
+$g(\Imax(\phi_3)) = \Imax(\phi)$, so $\dim_K \Imax(\phi) = 8$ and
+$A/\Imax(\phi) \cong \M$ as $K$-algebras. This proves Theorem~\ref{thm:min44}(c).
+
+\subsection{Removal of the nilpotency-index hypothesis}
+
+To prove Theorem~\ref{thm:min44}(d) without assuming $L^9 = 0$, we use two
+short, self-contained lemmas.
+
+\begin{lemma}[Left-normed powers]\label{lem:left-normed}
+For any mock-Lie algebra $L$ over any field $K$ and every $k \ge 2$,
+$L^k = L \circ L^{k-1}$.
+\end{lemma}
+
+\begin{proof}
+We show $L^i \circ L^j \subseteq L \circ L^{i+j-1}$ for all $i, j \ge 1$ by
+induction on $i$. The base case $i = 1$ is immediate. For $i \ge 2$, any
+element of $L^i$ is a sum of products $u \circ v$ with $u \in L^p$, $v \in L^q$,
+$p + q = i$, and $1 \le p, q < i$. For any $w \in L^j$, the Jacobi identity
+gives
+\[
+(u \circ v) \circ w = -(v \circ w) \circ u - (w \circ u) \circ v
+\in L^p \circ L^{q+j} + L^q \circ L^{p+j}.
+\]
+Since $p, q < i$, both summands lie in $L \circ L^{i+j-1}$ by the induction
+hypothesis.
+\end{proof}
+
+\begin{lemma}[Nilpotence of finite-dimensional mock-Lie algebras]\label{lem:fd-nilp}
+Let $K$ be any field with $\ch K \neq 2, 3$, and let $D$ be any
+finite-dimensional mock-Lie algebra over $K$. Then $D$ is nilpotent ($D^c = 0$
+for some $c \ge 1$).
+\end{lemma}
+
+\begin{proof}
+Call a linear map $\rho : D \to \End(W)$ on a finite-dimensional $K$-vector
+space $W$ a \emph{mock-Lie representation} if
+$\rho(x \circ y) = -\rho(x)\rho(y) - \rho(y)\rho(x)$ for all $x, y \in D$.
+Then $\rho(x \circ x) = -2\rho(x)^2$, and since $x \circ (x \circ x) = 0$
+(for $\ch K \neq 2, 3$), we have
+$0 = \rho(x \circ (x \circ x)) = 4\rho(x)^3$, hence $\rho(x)^3 = 0$ (so every
+$\rho(x)$ is nilpotent).
+
+We prove by induction on $\dim_K D$ that for every nonzero finite-dimensional
+representation $W$, the common annihilator
+$W^D := \{w \in W : \rho(d)w = 0\ \forall d \in D\}$ is nonzero. The case
+$\dim_K D = 0$ is trivial. For $\dim_K D \ge 1$, choose a maximal proper
+subalgebra $H \subsetneq D$. By the Jacobi identity, the induced action
+$\bar{L}_h(y + H) := h \circ y + H$ makes $D/H \neq 0$ a mock-Lie
+representation of $H$. Since $\dim_K H < \dim_K D$, induction yields $x \in D
+\setminus H$ with $H \circ x \subseteq H$; by maximality, $D = \langle H, x \rangle$.
+Applying induction to $\rho|_H$ on $W$ shows $W_0 := W^H \neq 0$. For any
+$h \in H$ and $w \in W_0$,
+\[
+\rho(h)\rho(x)w = -\rho(x)\rho(h)w - \rho(h \circ x)w = 0,
+\]
+since $h \circ x \in H$. Thus $W_0$ is $\rho(x)$-invariant. Because $\rho(x)$
+is nilpotent on $W_0 \neq 0$, there exists $0 \neq w_0 \in W_0$ with
+$\rho(x)w_0 = 0$. Since $\{d \in D : \rho(d)w_0 = 0\}$ is a subalgebra of $D$
+containing $H$ and $x$, it equals $D$, so $w_0 \in W^D \setminus \{0\}$.
+
+Taking the regular representation $\rho(x) = L_x$ on $W = D$ (valid by the
+Jacobi identity) and inducting on quotient representations yields a flag of
+ideals $0 = U_0 \subsetneq U_1 \subsetneq \dots \subsetneq U_m = D$ with
+$D \circ U_r \subseteq U_{r-1}$ for all $r$. By Lemma~\ref{lem:left-normed},
+$D^{m+1} = 0$.
+\end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:min44}(d)]
-Let $L$ be any mock-Lie algebra over $K$ ($\ch K \neq 2, 3$) with $L^9 = 0$ on
-which $G_8$ does not vanish identically. Choose $x, y, z \in L$ with
-$G_8(x, y, z) \neq 0$, and let $L' := \langle x, y, z \rangle \subseteq L$ be
-the subalgebra they generate. Since $(L')^9 \subseteq L^9 = 0$, the universal
-property of $A = F_3/F_3^9$ provides a surjective algebra homomorphism
-$\pi : A \twoheadrightarrow L'$ mapping $(a, b, c) \mapsto (x, y, z)$. Let
-$I := \ker(\pi) \subset A$. Because $\pi(G_8(a, b, c)) = G_8(x, y, z) \neq 0$,
-we have $G_8(a, b, c) \notin I$.
+Let $L$ be any mock-Lie algebra over $K$ ($\ch K \neq 2, 3$) on which $G_8$
+does not vanish identically. If $\dim_K L = \infty$, the bound
+$\dim_K L \ge 44$ holds trivially. Assume $\dim_K L < \infty$. Choose
+$x, y, z \in L$ with $G_8(x, y, z) \neq 0$, and let
+$B := \langle x, y, z \rangle \subseteq L$ be the subalgebra they generate.
+By Lemma~\ref{lem:fd-nilp}, $B$ is nilpotent ($B^c = 0$ for some $c \ge 1$).
+Because $G_8(x, y, z) \in B^8 \setminus \{0\}$, we have $B^8 \neq 0$. If
+$B^8 = B^9$, then Lemma~\ref{lem:left-normed} would give
+$B^8 = B^9 = B^{10} = \cdots = B^c = 0$, a contradiction. Therefore
+$B^8 / B^9 \neq 0$.
 
-Note that $I$ need \emph{not} be homogeneous. Consider the descending
-filtration $A = A^{\ge 1} \supset A^{\ge 2} \supset \cdots \supset A^{\ge 8}
-\supset A^{\ge 9} = 0$, where $A^{\ge d} := \bigoplus_{j=d}^8 A_j$, and define
-the associated graded ideal
+Put $C := B / B^9$. Then $C^9 = 0$, so the universal property of
+$A = F_3/F_3^9$ yields a surjective algebra homomorphism
+$\pi : A \twoheadrightarrow C$ sending $(a, b, c)$ to the images of
+$(x, y, z)$ in $C$. Because $\pi(A_8) = B^8 / B^9 \neq 0$ and $A_8$ is spanned
+by $(w_1, w_2, w_3)$ (Theorem~\ref{thm:min44}(b)), at least one element
+$w_i \in A_8$ satisfies $\pi(w_i) \neq 0$. Let $I := \ker(\pi) \subset A$;
+then $w_i \notin I$.
+
+Note that $I$ need not be homogeneous. Consider the descending filtration
+$A = A^{\ge 1} \supset A^{\ge 2} \supset \cdots \supset A^{\ge 8}
+\supset A^{\ge 9} = 0$, where $A^{\ge d} := \bigoplus_{j=d}^8 A_j$, and set
 \[
 \operatorname{in}(I) := \bigoplus_{d=1}^8 \bigl((I \cap A^{\ge d}) + A^{\ge d+1}\bigr) / A^{\ge d+1} \subseteq A.
 \]
-Then $\operatorname{in}(I)$ is a $\Z$-graded ideal of $A$ satisfying
-$\dim_K(A/I) = \dim_K(A/\operatorname{in}(I))$. Because $A^{\ge 9} = 0$, the
-degree-$8$ component of $\operatorname{in}(I)$ equals $I \cap A_8$. Hence
-$G_8(a, b, c) \notin I$ implies $G_8(a, b, c) \notin \operatorname{in}(I)_8$.
-By linear algebra, there exists a linear functional $\phi \in A_8^*$ such that
-$\phi(G_8(a, b, c)) = 1$ and $\operatorname{in}(I)_8 \subseteq \ker(\phi)$.
-By maximality of $\Imax(\phi)$, we have
-$\operatorname{in}(I) \subseteq \Imax(\phi)$, and therefore
+Then $\operatorname{in}(I)$ is a $\Z$-graded ideal of $A$ with
+$\dim_K(A/I) = \dim_K(A/\operatorname{in}(I))$. Since $A^{\ge 9} = 0$, we
+have $\operatorname{in}(I)_8 = I \cap A_8$, so $w_i \notin \operatorname{in}(I)_8$.
+Hence there exists $\phi \in A_8^*$ with $\phi(w_i) = 1$ and
+$\operatorname{in}(I)_8 \subseteq \ker(\phi)$. By maximality of $\Imax(\phi)$,
+we have $\operatorname{in}(I) \subseteq \Imax(\phi)$, and by
+Theorem~\ref{thm:min44}(c),
 \[
-\dim_K L \ge \dim_K L' = \dim_K(A/I) = \dim_K(A/\operatorname{in}(I))
+\dim_K L \ge \dim_K B \ge \dim_K C = \dim_K(A/I) = \dim_K(A/\operatorname{in}(I))
 \ge \dim_K(A/\Imax(\phi)) = 44.
 \]
-(This final inequality is also checked in Lean as
+(The final arithmetic step is formalized in Lean as
 \texttt{dim\_ge\_44\_bridge}.)
 
-If $\dim_K L = 44$, then every inequality above is an equality:
-$\dim_K L = \dim_K L'$ forces $L = L' = \langle x, y, z \rangle$, and
-$\dim_K \operatorname{in}(I) = \dim_K \Imax(\phi)$ together with
-$\operatorname{in}(I) \subseteq \Imax(\phi)$ forces
-$\operatorname{in}(I) = \Imax(\phi)$. Since $\pi$ is surjective and maps
-$A^{\ge d}$ onto $(L')^d = L^d$, the associated graded algebra $\gr(L)$ of $L$
-with respect to $\{L^d\}_{d=1}^9$ is canonically isomorphic to
+If $\dim_K L = 44$, every inequality is an equality: $L = B = \langle x, y, z \rangle$,
+$B^9 = 0$ (so $L^9 = 0$ and $C = L$), and
+$\operatorname{in}(I) = \Imax(\phi)$. Since $\pi : A \twoheadrightarrow L$
+maps $A^{\ge d}$ onto $L^d$, the associated graded algebra $\gr(L)$ with
+respect to $\{L^d\}_{d=1}^9$ is canonically isomorphic to
 $A/\operatorname{in}(I) = A/\Imax(\phi) \cong \M$. If $L$ is $\Z$-graded with
 $x, y, z$ homogeneous of degree $1$, then $I$ is already homogeneous, so
 $I = \operatorname{in}(I) = \Imax(\phi)$ and $L \cong \M$.
@@ -728,13 +879,12 @@ $I = \operatorname{in}(I) = \Imax(\phi)$ and $L \cong \M$.
 
 \begin{remark}[Independent confirmation of $U(\M)_{(3,3,2)} = 0$]
 As a cross-check of Section~4 of~\cite{Zusmanovich2017},
-\texttt{verify\_zero\_float.py} also builds the $3966$ distinct integer
+\texttt{verify\_zero\_float.py} constructs the $3966$ distinct integer
 generators of the enveloping relation ideal $J_{(3,3,2)}$ inside the
-$560$-dimensional word space $T_{(3,3,2)}$ and verifies that the rank equals
-$560$ over every prime in $\{5, 7, 11, 13, 17, 19, 23, 10^9+7, 10^9+9\}$.
-Thus a $560 \times 560$ integer submatrix has nonzero determinant in $\Z$,
-confirming $U(\M)_{(3,3,2)} = 0$ over $\Q$ (and hence $G_8(a,b,c) = 0$ in
-$U(\M)$ directly, independently of Glennie's identity).
+$560$-dimensional word space $T_{(3,3,2)}$ and verifies full rank $560$ over
+every prime in $\{5, 7, 11, 13, 17, 19, 23, 10^9+7, 10^9+9\}$. Thus a
+$560 \times 560$ integer submatrix has nonzero determinant in $\Z$, confirming
+$U(\M)_{(3,3,2)} = 0$ over $\Q$ (and over those listed primes).
 \end{remark}
 
 \section{Degree-6 Universal Speciality}\label{sec:deg6}
@@ -745,32 +895,37 @@ Let $\widetilde{F}$ be the free commutative (non-associative) algebra on
 generators $x_1, \dots, x_n$ over a field $K$ with $\ch K \neq 2$, and let
 $\iota_T : \widetilde{F} \to T(x_1, \dots, x_n)^{(+)}$ be the unique
 homomorphism extending $x_i \mapsto x_i$, where $T$ carries the symmetrized
-product $u \bullet v = \tfrac{1}{2}(uv + vu)$ (equivalently, the unscaled
-product $u \ast v = uv + vu$ multiplies each degree-$d$ element by $2^{d-1}$).
-For any $u, v, w \in \widetilde{F}$, let
-$S_3(u, v, w) := \sum_{\sigma \in S_3} u_{\sigma(1)} u_{\sigma(2)} u_{\sigma(3)} \in T$
-be the full symmetrized triple sum. Direct expansion gives
+product $u \bullet v = \tfrac{1}{2}(uv + vu)$. For any $U, V, W \in T$, let
+$S_3(U, V, W) := U(VW + WV) + V(WU + UW) + W(UV + VU)$ be the full sum over
+all $6$ permutations of $(U, V, W)$. Setting $U = \iota_T(u)$, $V = \iota_T(v)$,
+$W = \iota_T(w)$, we have
+\[
+\iota_T\bigl(u(vw)\bigr) = \tfrac{1}{4}\bigl(UVW + UWV + VWU + WVU\bigr).
+\]
+Summing cyclically over $(u, v, w)$ makes each of the $6$ permutations appear
+exactly twice, yielding
 \begin{equation}\label{eq:S3-jacobi}
 \iota_T\bigl(u(vw) + v(wu) + w(uv)\bigr)
-= \tfrac{1}{4}\bigl[
-  \iota_T(u)(\iota_T(v)\iota_T(w) + \iota_T(w)\iota_T(v)) + \text{cyc.}
-\bigr]
-= \tfrac{1}{2}\, S_3(\iota_T(u), \iota_T(v), \iota_T(w)).
+= \tfrac{1}{2}\, S_3\bigl(\iota_T(u), \iota_T(v), \iota_T(w)\bigr).
 \end{equation}
 
 \begin{lemma}[Canonical enveloping presentation]\label{lem:env-pres}
 Let $K$ be any field with $\ch K \neq 2$, and let
 $\MLie = \widetilde{F}/\mathcal{J}$ be the free mock-Lie algebra on
 $x_1, \dots, x_n$, where $\mathcal{J}$ is the ideal generated by all Jacobi
-elements $u(vw) + v(wu) + w(uv)$ ($u, v, w \in \widetilde{F}$). Let
+elements $j(u,v,w) = u(vw) + v(wu) + w(uv)$ ($u, v, w \in \widetilde{F}$).
+Choose a \emph{multihomogeneous} set of representatives $\{\tilde{u}_i\}$ in
+$\widetilde{F}$ for a multihomogeneous $K$-basis of $\MLie$ (each $\tilde{u}_i$
+having the exact same multidegree as its image in $\MLie$). Let
 $J \subset T(x_1, \dots, x_n)$ be the two-sided associative ideal generated by
-$S_3(\iota_T(\tilde{u}), \iota_T(\tilde{v}), \iota_T(\tilde{w}))$ as
-$\tilde{u}, \tilde{v}, \tilde{w}$ run over chosen representatives of a
-homogeneous basis of $\MLie$. Then $U(\MLie) \cong T(x_1, \dots, x_n)/J$
-canonically as multihomogeneous associative algebras.
-(Note that scaling each homogeneous element of degree $d$ by $2^{d-1}$ via
-the unscaled product $u \ast v = uv + vu = 2(u \bullet v)$ multiplies each
-generator by a unit when $\ch K \neq 2$, leaving $J$ unchanged.)
+$S_3(\iota_T(\tilde{u}_i), \iota_T(\tilde{u}_j), \iota_T(\tilde{u}_k))$ over
+all triples of these representatives. Then
+$U(\MLie) \cong T(x_1, \dots, x_n)/J$ canonically as multihomogeneous
+associative algebras. In particular, in any multidegree $\lambda$, the
+component $J_\lambda$ is spanned by all context products
+$p\, S_3(\iota_T(\tilde{u}_i), \iota_T(\tilde{u}_j), \iota_T(\tilde{u}_k))\, q$
+of total multidegree $\lambda$, where $p, q$ range over all words in
+$\{x_1, \dots, x_n\}$ (including the empty word).
 \end{lemma}
 
 \begin{proof}
@@ -778,76 +933,87 @@ Write $B := T/J$ and $q : T \twoheadrightarrow B$ for the projection. We prove
 by induction on total degree $d$ that $q(\iota_T(\mathcal{J}_d)) = 0$. For
 $d \le 2$, $\mathcal{J}_d = 0$. Assume $q(\iota_T(\mathcal{J}_{<d})) = 0$.
 Every element of $\mathcal{J}_d$ is a linear combination of elements obtained
-from a Jacobi generator $j(u,v,w)$ of degree $d' \le d$ by repeated
-multiplication in $\widetilde{F}$. Because
+from a homogeneous Jacobi generator $j(u,v,w)$ of degree $d' \le d$ by
+repeated multiplication in $\widetilde{F}$. Because
 $\iota_T(xy) = \tfrac{1}{2}(\iota_T(x)\iota_T(y) + \iota_T(y)\iota_T(x))$ and
 $J$ is a two-sided associative ideal, it suffices to show
 $q(\iota_T(j(u,v,w))) = 0$ for homogeneous $u, v, w \in \widetilde{F}$ with
-$\deg u + \deg v + \deg w = d' \le d$. Each of $u, v, w$ has degree strictly
-less than $d' \le d$, so modulo $\mathcal{J}_{<d}$ it equals a linear
-combination of the chosen basis representatives $\tilde{u}_i$. By the induction
-hypothesis, $q(\iota_T(u))$ equals that linear combination of
-$q(\iota_T(\tilde{u}_i))$, and similarly for $v, w$. By~\eqref{eq:S3-jacobi}
-and the definition of $J$, we obtain
+$\deg u + \deg v + \deg w = d' \le d$. Each of $u, v, w$ has total degree
+strictly less than $d' \le d$, so modulo $\mathcal{J}_{<d}$ it equals a linear
+combination of the chosen multihomogeneous representatives $\tilde{u}_i$ of
+the same degree. By the induction hypothesis, $q(\iota_T(u))$ equals that
+linear combination of $q(\iota_T(\tilde{u}_i))$, and similarly for $v, w$.
+By~\eqref{eq:S3-jacobi} and the definition of $J$,
 $q(\iota_T(j(u,v,w))) = \tfrac{1}{2} q(S_3(\iota_T(u), \iota_T(v), \iota_T(w))) = 0$.
 
 Therefore $q \circ \iota_T : \widetilde{F} \to B^{(+)}$ factors through a
-homomorphism $\varphi : \MLie \to B^{(+)}$, which induces a unique associative
+homomorphism $\varphi : \MLie \to B^{(+)}$, inducing a unique associative
 homomorphism $\psi : U(\MLie) \to B$ sending $\iota(x_i) \mapsto q(x_i)$.
 Conversely, the universal map $\theta : T \to U(\MLie)$ extending
 $x_i \mapsto \iota(x_i)$ satisfies
-$\theta(S_3(\iota_T(\tilde{u}), \iota_T(\tilde{v}), \iota_T(\tilde{w})))
-= 2\,\theta(\iota_T(j(\tilde{u},\tilde{v},\tilde{w}))) = 0$, so $\theta$
-factors through $\bar{\theta} : B \to U(\MLie)$. The maps $\psi$ and
-$\bar{\theta}$ are inverse on the generating sets $\{\iota(x_i)\}$ and
-$\{q(x_i)\}$ (recall that $\iota(\MLie)$ is generated under symmetrized
-products by $\{\iota(x_i)\}$), hence are mutually inverse isomorphisms.
+$\theta(S_3(\iota_T(\tilde{u}_i), \iota_T(\tilde{u}_j), \iota_T(\tilde{u}_k)))
+= 2\,\theta(\iota_T(j(\tilde{u}_i,\tilde{u}_j,\tilde{u}_k))) = 0$, so
+$\theta$ factors through $\bar{\theta} : B \to U(\MLie)$. The maps $\psi$ and
+$\bar{\theta}$ are inverses on the generating sets $\{\iota(x_i)\}$ and
+$\{q(x_i)\}$, hence are mutually inverse isomorphisms.
 \end{proof}
+
+Note that replacing $u \bullet v = \tfrac{1}{2}(uv + vu)$ by the unscaled
+product $u \ast v = uv + vu$ multiplies each homogeneous degree-$d$
+representative $\iota_T(\tilde{u})$ by $2^{d-1}$ (a unit whenever
+$\ch K \neq 2$), leaving the ideal $J$ unchanged and scaling the matrix of
+$\MLie_\lambda \to T_\lambda$ by the unit $2^{|\lambda|-1}$.
 
 \subsection{Exact integer dual certificates for all \texorpdfstring{$29$}{29} partitions of \texorpdfstring{$1 \le d \le 6$}{1 <= d <= 6}}
 
 For a multidegree $\lambda \vdash d$ with $r = \dim_K \MLie_\lambda > 0$ and
-word-space dimension $N = |T_\lambda|$, let $M_\lambda \in \Z^{N \times r}$
-represent the unscaled basis images (using $u \ast v = uv + vu = 2(u\bullet v)$)
-of $\MLie_\lambda$ in $T_\lambda$, and let $J_\lambda \subset \Z^N$ be the
-integer spanning set of the degree-$\lambda$ generators of $J$ produced by
-Lemma~\ref{lem:env-pres}.
+word-space dimension $N = |T_\lambda| = d!/\prod_i \lambda_i!$, let
+$M_\lambda \in \Z^{N \times r}$ represent the unscaled basis images of
+$\MLie_\lambda$ in $T_\lambda$, and let $R_\lambda \in \Z^{m \times N}$ be
+the integer matrix whose rows are the distinct context generators of
+$J_\lambda$ produced by Lemma~\ref{lem:env-pres}.
 
 \begin{lemma}[Dual-certificate injectivity soundness]\label{lem:dual-cert}
 Suppose there exists an integer matrix $\Psi_\lambda \in \Z^{N \times r}$ such
 that:
 \begin{enumerate}
-\item[(i)] $v^T \Psi_\lambda = 0$ identically over $\Z$ for every generator
-$v \in J_\lambda$; and
+\item[(i)] $R_\lambda \Psi_\lambda = 0$ identically over $\Z$; and
 \item[(ii)] $D_\lambda := \det(M_\lambda^T \Psi_\lambda) \in \Z$ is nonzero.
 \end{enumerate}
 Then over every field $K$ whose characteristic does not divide $2$, $D_\lambda$,
-or any Jacobi elimination pivot prime used to construct the basis of
-$\MLie_{\le \lambda}$, the canonical map
+or any Jacobi elimination pivot prime (numerator or denominator) used to
+construct the basis of $\MLie_{\le \lambda}$, the canonical map
 $\MLie_\lambda \to U(\MLie)_\lambda$ is injective.
 \end{lemma}
 
 \begin{proof}
-Suppose $m = M_\lambda c$ ($c \in K^r$) lies in the $K$-span of $J_\lambda$.
-By (i), every column of $\Psi_\lambda$ annihilates $J_\lambda$ over $K$, so
-$(M_\lambda^T \Psi_\lambda)^T c = \Psi_\lambda^T m = 0$. By (ii),
-$M_\lambda^T \Psi_\lambda$ is invertible over $K$, hence $c = 0$.
-Since the unscaled images differ from $\iota_T$ by the unit $2^{d-1} \in K^\times$,
-the map $\MLie_\lambda \to U(\MLie)_\lambda$ is injective. (This implication
-is also formalized in Lean as \texttt{dual\_certificate\_injective}.)
+Suppose $M_\lambda c$ ($c \in K^r$) lies in the $K$-rowspan of $R_\lambda$,
+say $M_\lambda c = R_\lambda^T u$. By (i),
+$(M_\lambda^T \Psi_\lambda)^T c = \Psi_\lambda^T M_\lambda c
+= (R_\lambda \Psi_\lambda)^T u = 0$. By (ii), $M_\lambda^T \Psi_\lambda$ is
+invertible over $K$, hence $c = 0$. Since the unscaled images differ from
+$\iota_T$ by the unit $2^{d-1} \in K^\times$, the map
+$\MLie_\lambda \to U(\MLie)_\lambda$ is injective. (This implication is also
+formalized in Lean as \texttt{dual\_certificate\_injective}.)
 \end{proof}
 
 \begin{table}[t]
 \centering
 \caption{Exact integer dual certificates for all $18$ partitions $\lambda \vdash d$
 ($1 \le d \le 6$) with $\dim \MLie_\lambda > 0$, verified in
-\texttt{verify\_zero\_float.py}. The remaining $11$ partitions
-($(3), (4), (3,1), (5), (4,1), (3,2), (6), (5,1), (4,2), (4,1,1), (3,3)$) have
-$\dim \MLie_\lambda = 0$ with all Jacobi pivot primes contained in $\{2, 3\}$.}
+\texttt{verify\_zero\_float.py}. Injectivity of
+$\MLie_\lambda \to U(\MLie)_\lambda$ holds uniformly over every field $K$ with
+$\ch K \neq 2, 3$ (all Jacobi pivot primes and $\det(M_\lambda^T\Psi_\lambda)$
+primes lie in $\{2, 3\}$). The columns $\operatorname{rk}_\Q J_\lambda$ and
+$\dim_\Q U_\lambda$ record characteristic-$0$ values (uniform rank across all
+primes $p \ge 5$ is not separately certified by $\Psi_\lambda$). The remaining
+$11$ partitions ($(3), (4), (3,1), (5), (4,1), (3,2), (6), (5,1), (4,2),
+(4,1,1), (3,3)$) have $\dim \MLie_\lambda = 0$ with all Jacobi pivot primes
+contained in $\{2, 3\}$.}
 \label{tab:deg6}
 \begin{tabular}{@{}clrrrrrrcc@{}}
 \toprule
-$d$ & Partition $\lambda$ & $|T_\lambda|$ & $\operatorname{rk} J_\lambda$ & $\dim U_\lambda$ & $\dim \MLie_\lambda$ & $|J_{\mathrm{gen}}|$ & $\max|\psi|$ & Jac.\ primes & $\det$ primes \\
+$d$ & Partition $\lambda$ & $|T_\lambda|$ & $\operatorname{rk}_\Q J_\lambda$ & $\dim_\Q U_\lambda$ & $\dim \MLie_\lambda$ & $|J_{\mathrm{gen}}|$ & $\max|\psi|$ & Jac.\ primes & $\det$ primes \\
 \midrule
 $1$ & $(1)$ & $1$ & $0$ & $1$ & $1$ & $0$ & $1$ & $\emptyset$ & $\emptyset$ \\
 $2$ & $(2)$ & $1$ & $0$ & $1$ & $1$ & $0$ & $1$ & $\emptyset$ & $\{2\}$ \\
@@ -873,56 +1039,74 @@ $6$ & $(1^6)$ & $720$ & $545$ & $175$ & $50$ & $1650$ & $69$ & $\{2\}$ & $\{2,3\
 
 \begin{proof}[Proof of Theorem~\ref{thm:deg6}]
 Running \texttt{verify\_zero\_float.py} constructs $\Psi_\lambda$ (via modular
-RREF mod $p_1 = 10^9 + 7$ followed by rational reconstruction and denominator
+RREF modulo $10^9 + 7$ followed by rational reconstruction and denominator
 clearing) and verifies conditions (i) and (ii) of Lemma~\ref{lem:dual-cert}
-\emph{strictly over $\Z$ and $\Q$} for all $18$ nonzero partitions
-$\lambda \vdash d$ ($1 \le d \le 6$), summarized in Table~\ref{tab:deg6}. For
-every single partition, both the Jacobi pivot primes and the prime factors of
-$D_\lambda = \det(M_\lambda^T \Psi_\lambda)$ are contained in $\{2, 3\}$.
-For the remaining $11$ partitions, exact $\Q$-RREF confirms
-$\MLie_\lambda = 0$ with all Jacobi pivot primes contained in $\{2, 3\}$.
-Therefore $\MLie_\lambda \to U(\MLie)_\lambda$ is injective over every field
-$K$ with $\ch K \neq 2, 3$.
+strictly over $\Z$ and $\Q$ for all $18$ nonzero partitions
+$\lambda \vdash d$ ($1 \le d \le 6$), summarized in Table~\ref{tab:deg6}.
+For every partition, both the Jacobi pivot primes and the prime factors of
+$D_\lambda = \det(M_\lambda^T \Psi_\lambda)$ are contained in $\{2, 3\}$. For
+the remaining $11$ partitions, exact $\Q$-RREF confirms $\MLie_\lambda = 0$
+with all Jacobi pivot primes contained in $\{2, 3\}$. Therefore
+$\MLie_\lambda \to U(\MLie)_\lambda$ is injective over every field $K$ with
+$\ch K \neq 2, 3$ whenever $\ell(\lambda) \le n$ (up to permutation and
+padding by zero coordinates).
 
-For any free nilpotent mock-Lie algebra $N_{n,c} = \MLie(x_1,\dots,x_n)/\MLie^c$
-with $c \le 7$, the algebra $N_{n,c}$ is generated by the images of
-$x_1, \dots, x_n$, so by the same universal-property argument as in
-Lemma~\ref{lem:env-pres},
-$U(N_{n,c}) \cong T(x_1,\dots,x_n) / (J + \langle \iota_T(\MLie^c) \rangle)$.
+To connect this to $s$-identities: the image
+$\iota(\MLie) \subseteq U(\MLie)^{(+)}$ is itself a special mock-Lie algebra,
+so any polynomial identity vanishing in every special mock-Lie algebra must
+belong to $\ker(\iota : \MLie \to U(\MLie))$; conversely, every element of
+$\ker(\iota)$ vanishes under every speciality representation by the universal
+property of $U(\MLie)$. Because $\ker(\iota)$ is multigraded (over every
+field, finite or infinite), injectivity in all multidegrees of total degree
+at most $6$ implies that no nonzero mock-Lie $s$-identity of total degree at
+most $6$ exists over any field $K$ with $\ch K \neq 2, 3$.
+
+Finally, for any free nilpotent mock-Lie algebra
+$N_{n,c} = \MLie(x_1,\dots,x_n)/\MLie^c$ with $c \le 7$, the universal
+property of $U(-)$ gives
+\[
+U(N_{n,c}) \cong U(\MLie) / \langle \iota(\MLie^c) \rangle.
+\]
 Because the quotient ideal $\MLie^c$ is concentrated strictly in total degree
-$\ge c$, the two-sided ideal $\langle \iota_T(\MLie^c) \rangle$ is also
+$\ge c$, the two-sided ideal $\langle \iota(\MLie^c) \rangle$ is also
 concentrated strictly in total degree $\ge c$. Hence in every total degree
 $d \le c - 1 \le 6$, we have $(N_{n,c})_d = \MLie_d$ and
-$U(N_{n,c})_d = U(\MLie)_d$.
-Thus $N_{n,c} \to U(N_{n,c})$ is injective in every degree $d < c$, and
-trivially injective in every degree $d \ge c$ where $(N_{n,c})_d = 0$.
-Therefore $N_{n,c}$ is special over every field $K$ with $\ch K \neq 2, 3$.
+$U(N_{n,c})_d = U(\MLie)_d$, so $N_{n,c} \to U(N_{n,c})$ is injective in
+every degree $d < c$ (and trivially injective in degree $d \ge c$, where
+$(N_{n,c})_d = 0$). Therefore $N_{n,c}$ is special over every field $K$ with
+$\ch K \neq 2, 3$.
 \end{proof}
 
 \section{Conclusion and Remaining Scope}\label{sec:conclusion}
 
-We have completely and unconditionally resolved Conjecture~2.1 of
-Zusmanovich~\cite{Zusmanovich2017} in all dimensions (finite and infinite) and
-for every totally ordered basis over every field $K$ with $\ch K \neq 2, 3$
-(Theorem~\ref{thm:pbw}), and classified the characteristic-$3$ boundary
-completely under both standard and unhalved enveloping conventions
-(Theorem~\ref{thm:char3}). For Question~4.1 of~\cite{Zusmanovich2017}, we
-proved unconditionally (with no grading, $3$-generator, or algebraic-closure
-assumption) that every mock-Lie algebra $L$ of nilpotency index at most $9$
-over any field $K$ with $\ch K \neq 2, 3$ on which Glennie's identity $G_8$
-does not vanish satisfies $\dim_K L \ge 44$, with equality forcing
-$\gr(L) \cong \M$ (Theorem~\ref{thm:min44}). For Question~4.2
-of~\cite{Zusmanovich2017}, we certified over every field $K$ with
-$\ch K \neq 2, 3$ that no mock-Lie $s$-identity of degree at most $6$ exists,
-so every free nilpotent mock-Lie algebra of nilpotency index at most $7$ is
-special (Theorem~\ref{thm:deg6}).
+We have resolved Conjecture~2.1 of Zusmanovich~\cite{Zusmanovich2017} in all
+dimensions (finite and infinite) and for every totally ordered basis over
+every field $K$ with $\ch K \neq 2, 3$ (Theorem~\ref{thm:pbw}), and
+classified the characteristic-$3$ boundary completely under both the standard
+and unhalved enveloping conventions (Theorem~\ref{thm:char3}). For
+Question~4.1 of~\cite{Zusmanovich2017}, we proved (with no nilpotency-index,
+grading, $3$-generator, or algebraic-closure assumption) that over every field
+$K$ with $\ch K \neq 2, 3$, every mock-Lie algebra on which Glennie's identity
+$G_8$ does not vanish identically satisfies $\dim_K L \ge 44$, with equality
+forcing $L^9 = 0$ and $\gr(L) \cong \M$ (Theorem~\ref{thm:min44}). For
+Question~4.2 of~\cite{Zusmanovich2017}, we certified over every field $K$ with
+$\ch K \neq 2, 3$ that no nonzero mock-Lie $s$-identity of total degree at
+most $6$ exists, so every free nilpotent mock-Lie algebra of nilpotency index
+at most $7$ is special (Theorem~\ref{thm:deg6}).
 
-For completeness of scope, two sub-questions lie outside the theorems proved
-here: whether an exceptional mock-Lie algebra of dimension strictly less than
-$44$ can exist when its nilpotency index is at least $10$, and whether a
-non-free quotient mock-Lie algebra of nilpotency index $7$ or $8$ can fail to
-embed in its universal enveloping algebra (analogously to the non-free
-index-$6$ exceptional Jordan algebras of Slin'ko's theorem).
+Five sub-questions remain outside the results proved here:
+\begin{enumerate}
+\item Whether an exceptional mock-Lie algebra of dimension strictly less than
+$44$ exists that satisfies $G_8 = 0$.
+\item Whether a non-free quotient mock-Lie algebra of nilpotency index $6$ can
+be exceptional.
+\item Whether a non-free quotient mock-Lie algebra of nilpotency index $7$ or
+$8$ can be exceptional.
+\item Whether free nilpotent mock-Lie algebras of nilpotency index $8$
+(i.e., $\MLie/\MLie^8$) are special.
+\item Whether a nonzero mock-Lie $s$-identity of total degree $7$ exists
+(fixing the minimal $s$-identity degree between $7$ and $8$).
+\end{enumerate}
 
 \begin{figure}[t]
 \centering
@@ -930,17 +1114,30 @@ index-$6$ exceptional Jordan algebras of Slin'ko's theorem).
 \caption{(a) Palindromic Hilbert profile of $A = F_3/F_3^9$ ($\dim 52$) versus
 the minimal quotient $\M = A/\Imax(\phi_3)$ ($\dim 44$), showing the exact
 $8$-dimensional $\deg_c = 3$ kernel. (b) Dimensions of $\MLie_\lambda$ and
-$U(\MLie)_\lambda$ for all $6$ nonzero partitions of degree $6$, each certified
-injective over $\Z$ with all bad primes contained in $\{2, 3\}$.}
+$U(\MLie)_\lambda$ (characteristic-$0$ values for $\dim U_\lambda$) for all
+$6$ nonzero partitions of degree $6$; injectivity
+$\MLie_\lambda \hookrightarrow U(\MLie)_\lambda$ is certified uniformly over
+every field $K$ with $\ch K \neq 2, 3$.}
 \label{fig:summary}
 \end{figure}
 
 \begin{thebibliography}{9}
 
+\bibitem{Glennie1966}
+C.~M.~Glennie,
+\emph{Some identities valid in special Jordan algebras but not valid in all
+Jordan algebras},
+Pacific J.\ Math.\ \textbf{16} (1966), 69--80.
+
 \bibitem{HJS1997}
 I.~R.~Hentzel, D.~P.~Jacobs, and S.~R.~Sverchkov,
 \emph{An exceptional Jordan nilalgebra of index $3$},
 preprint, Novosibirsk (1997).
+
+\bibitem{Jacobson1968}
+N.~Jacobson,
+\emph{Structure and Representations of Jordan Algebras},
+Amer.\ Math.\ Soc.\ Colloq.\ Publ.\ \textbf{39}, Providence, RI (1968).
 
 \bibitem{Zusmanovich2017}
 P.~Zusmanovich,
@@ -954,26 +1151,24 @@ Linear Algebra Appl.\ \textbf{518} (2017), 79--96;
 
 \section{Reproducibility and Lean 4.36.0 Audit}\label{app:lean}
 
-This appendix provides a self-contained guide for verifying every computational
-and formal artifact in the accompanying MIT-licensed repository.
+This appendix provides reproduction steps and the exact scope of the Lean
+formalization in the accompanying MIT-licensed repository.
 
-\subsection{Five-layer verification pipeline}
+\subsection{Verification commands}
 
 \begin{enumerate}
-\item \textbf{Exact zero-float verifier:}
+\item \textbf{Exact rational/integer verifier:}
 \texttt{python verify\_zero\_float.py} (pure integer and \texttt{Fraction}
-arithmetic; AST-verified zero float literals, zero \texttt{float} calls, zero
-\texttt{numpy}/\texttt{scipy} imports) regenerates
-\texttt{results/verification\_summary.json} in approximately $11$\,s on Linux.
-\item \textbf{High-precision cross-check:}
-\texttt{python hp\_check.py} confirms exact invariants ($44/52 = 11/13$,
-$50/175 = 2/7$, $96 = 2^5\cdot 3$, and all degree-$6$ dimension bounds) at
-$50$-digit \texttt{mpmath} precision.
+arithmetic; AST hygiene check for float literals and \texttt{numpy}/\texttt{scipy})
+regenerates \texttt{results/verification\_summary.json}.
+\item \textbf{Numerical sanity check (not part of exact proofs):}
+\texttt{python hp\_check.py} cross-checks key dimension ratios at $50$-digit
+\texttt{mpmath} precision.
 \item \textbf{Automated test suite:}
 \texttt{python -m pytest -W error -v} runs $8$ tests covering Hilbert vectors,
-pivot primes, $S_3$ and $\Z[t]$ transvection identities, $\Imax(\phi_3)$,
-$Z(\M)$, all $29$ degree-$\le 6$ certificates, $U(\M)_{(3,3,2)} = 0$, the
-characteristic-$3$ tables, and AST zero-float hygiene.
+pivot primes, signed permutation covariance and $\Z[\tfrac{1}{2}][t]$
+transvections, $\Imax(\phi_3)$, $Z(\M)$, all $29$ degree-$\le 6$ certificates,
+$U(\M)_{(3,3,2)} = 0$, the characteristic-$3$ tables, and AST hygiene.
 \item \textbf{Lean~4.36.0 pure-\texttt{Init} proof:}
 From \texttt{lean/}, run:\par\smallskip
 \begin{footnotesize}\noindent
@@ -987,13 +1182,53 @@ All tracked text files use LF line endings (enforced by \texttt{.gitattributes})
 and are covered by \texttt{SHA256SUMS} (\texttt{sha256sum -c SHA256SUMS}).
 \end{enumerate}
 
+\subsection{Principal Lean 4.36.0 theorem signatures}
+
+The file \texttt{lean/MockLiePBW.lean} defines minimal pure-\texttt{Init}
+structures \texttt{KField}, \texttt{KVec}, \texttt{MockLieAlg},
+\texttt{AssocEnvAlg}, and \texttt{EnvelopingHom} (encoding
+$\iota(x)\iota(y)+\iota(y)\iota(x)=2\iota(x\circ y)$ and
+$\iota(x)^2=\iota(x\circ x)$). The exact statements of the principal theorems
+are:
+{\footnotesize\raggedright
+\begin{itemize}
+\item \texttt{pbw\_conjecture\_resolution}: given \texttt{h2 : two != zero},
+\texttt{h3 : three != zero}, \texttt{phi : EnvelopingHom K L A}, and
+\texttt{hnonab : not IsAbelian L}, produces \texttt{a b : L} with
+\texttt{b = bmul a a}, linear independence of \texttt{a, b} over \texttt{K},
+and \texttt{amul (phi.iota a) (phi.iota b) = vzero}.
+\item \texttt{env\_expand\_pair\_straightened}: proves the exact
+straightened expansion of \texttt{amul (phi.iota (a1*x1 + a2*x2)) (phi.iota (b1*x1 + b2*x2))}
+with ordered degree-$2$ coefficient \texttt{a1*b2 - a2*b1}.
+\item \texttt{exists\_nonzero\_minor\_fin}: for any linearly independent
+\texttt{alpha, beta : Fin n -> K}, yields \texttt{i < j} with
+\texttt{alpha i * beta j - alpha j * beta i != zero}.
+\item \texttt{char3\_quad\_jacobi\_forces\_zero}: given
+\texttt{h3 : three = zero}, \texttt{bmul x y = alpha(y)*x + alpha(x)*y},
+\texttt{alpha a = one}, and \texttt{alpha v = zero}, proves
+\texttt{v = vzero}.
+\item \texttt{sl3\_transitive\_nonzero}: for any field \texttt{K} and any
+nonzero \texttt{(v0, v1, v2) : K\^{}3}, constructs \texttt{M : Fin 3 -> Fin 3 -> K}
+with \texttt{det3 M = one} and third column \texttt{(v0, v1, v2)}.
+\item \texttt{ideal\_subset\_imax}: for any ideal predicate \texttt{inI}
+whose degree-$8$ elements satisfy \texttt{phi\_zero}, proves
+\texttt{inI x -> InImax bmul deg phi\_zero x}.
+\item \texttt{dim\_ge\_44\_bridge}: proves
+\texttt{dimL >= 44} from \texttt{dimL >= dimL'},
+\texttt{dimL' + dimI = dimA}, \texttt{dimI = dimInI},
+\texttt{dimInI <= dimImax}, \texttt{dimA = 52}, and \texttt{dimImax = 8}.
+\item \texttt{dual\_certificate\_injective}: given a pairing matrix
+\texttt{pair} with left inverse \texttt{winv}, proves
+\texttt{(forall k, dot (pair k) c = zero) -> forall i, c i = zero}.
+\end{itemize}
+\par}
+
 \subsection{Verbatim list of all 58 audited Lean 4.36.0 declarations}
 
-Every declaration below in \texttt{MockLiePBW.lean} was independently checked
-with \texttt{\#print axioms} in \texttt{AuditAxioms.lean} and depends only on
-a subset of $\{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$
-(with zero \texttt{sorry}, zero \texttt{native\_decide}, and zero Mathlib
-dependencies).
+Every declaration below in \texttt{MockLiePBW.lean} was checked with
+\texttt{\#print axioms} in \texttt{AuditAxioms.lean} and depends only on a
+subset of $\{\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}\}$
+(zero \texttt{sorry}, zero \texttt{native\_decide}, zero Mathlib dependencies).
 
 {\footnotesize\raggedright
 \begin{itemize}
@@ -1013,7 +1248,7 @@ dependencies).
 \texttt{KVec.eq\_zero\_of\_smul\_eq\_zero},
 \texttt{MockLieAlg.bmul\_add\_right}, \texttt{MockLieAlg.bmul\_smul\_right},
 \texttt{MockLieAlg.bmul\_zero\_left}, \texttt{MockLieAlg.bmul\_zero\_right}.
-\item \emph{Section~2 (Theorem~\ref{thm:pbw}, $10$ declarations):}
+\item \emph{Section~2 (Theorem~\ref{thm:pbw} core obstruction, $10$ declarations):}
 \texttt{exists\_sq\_ne\_zero}, \texttt{self\_mul\_sq\_eq\_zero},
 \texttt{lin\_indep\_self\_sq}, \texttt{env\_mul\_comm\_sq},
 \texttt{env\_mul\_sq\_eq\_triple}, \texttt{env\_mul\_sq\_eq\_zero},
@@ -1034,13 +1269,12 @@ dependencies).
 \end{itemize}
 \par}
 
-\noindent\textbf{Explicit Lean scope boundary:} The finite matrix tables
-($A = F_3/F_3^9$, $\Imax(\phi_3)$, $G_8 = -96 e_{(3,3,2)}$, the six
-$\Z[t]$ transvections, $U(\M)_{(3,3,2)} = 0$, and the $29$ integer dual
-certificates for $1 \le d \le 6$) are verified by
-\texttt{verify\_zero\_float.py} and \texttt{pytest}, \emph{not} inside Lean.
-The polarization-to-linearity step of Lemma~\ref{lem:quad} and the canonical
-enveloping-presentation induction of Lemma~\ref{lem:env-pres} are proved
-analytically in the text.
+\noindent\textbf{Explicit Lean scope boundary:} Lean does not construct the
+universal tensor-algebra quotient $U(L)$ or the exterior algebra $\bigwedge(L)$,
+does not formalize the polarization-to-linearity step of Lemma~\ref{lem:quad},
+the nilpotence lemma (Lemma~\ref{lem:fd-nilp}), or the induction of
+Lemma~\ref{lem:env-pres}, and does not re-verify the finite matrix tables
+($A = F_3/F_3^9$, $\Imax(\phi_3)$, $G_8$, the six $\Z[\tfrac{1}{2}][t]$
+transvections, $U(\M)_{(3,3,2)} = 0$, and the $29$ integer dual certificates).
 
 \end{document}
