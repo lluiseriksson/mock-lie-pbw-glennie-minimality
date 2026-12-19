@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: pip install mpmath pytest matplotlib
+      - name: Exact zero-float verifier
+        run: python verify_zero_float.py
+      - name: 50-digit mpmath cross-check
+        run: python hp_check.py
+      - name: Pytest suite
+        run: python -m pytest -W error -v
+      - name: TeX parity check
+        run: python scripts/check_tex_parity.py
+      - name: Install Lean 4.36.0 via elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build, leanchecker, and axiom audit
+        run: |
+          cd lean
+          lake build
+          lake env lean -DwarningAsError=true MockLiePBW.lean
+          lake env leanchecker --fresh MockLiePBW
+          lake env lean -DwarningAsError=true AuditAxioms.lean
+      - name: Verify SHA256SUMS
+        run: sha256sum -c SHA256SUMS
